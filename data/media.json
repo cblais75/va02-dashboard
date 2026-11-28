@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T21:29:01.855Z",
+  "updated_at": "2026-11-28T20:23:39.211Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -62,6 +62,20 @@
       "tags": []
     },
     {
+      "id": "CBMiugFBVV95cUxNdEY1eHR4MEh4SUxwc3ZobTdfZWhBTzlxOHNFS2VrRF9ESTFvVUhsVWc5S2xpdEwzUWJxcHlCajZpbUZiNjlHNXY1Z2dya2piRDh2U2QxV0FPcll3YzZHc1A0OVY2clZRS2tnS2c0Mk9yUEhIbE44YlJQdFpJbzdVYnFRVC1TVHJQZm4wLVpsZVV3Qml3NldOUjE3WE8wa0ZjUnJRQWk3Tk1sRWpDVHNqOFM4SEpWbVZFWEE",
+      "headline": "Taylor and Luria say restoring access to healthcare will be a priority in January",
+      "outlet": "WVTF",
+      "outlet_domain": "wvtf.org",
+      "local": false,
+      "official": false,
+      "date": "2026-11-25T14:06:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdEY1eHR4MEh4SUxwc3ZobTdfZWhBTzlxOHNFS2VrRF9ESTFvVUhsVWc5S2xpdEwzUWJxcHlCajZpbUZiNjlHNXY1Z2dya2piRDh2U2QxV0FPcll3YzZHc1A0OVY2clZRS2tnS2c0Mk9yUEhIbE44YlJQdFpJbzdVYnFRVC1TVHJQZm4wLVpsZVV3Qml3NldOUjE3WE8wa0ZjUnJRQWk3Tk1sRWpDVHNqOFM4SEpWbVZFWEE?oc=5",
+      "candidates": [
+        "luria"
+      ],
+      "tags": []
+    },
+    {
       "id": "CBMi-wFBVV95cUxPa2FYWW5hbzcxVnUtdG1EMTQ4b2Jxek15OG5mTk9SYjNVSktzc1gtZGVIMFVBNmJZbm9GSHF4aVJ0Wm44TTM2WHVQektRWHJYTU0tTl84SVdHazZCRGdDZk80VExxWG02X20zLXNoSGpZdEFhYi16bjNHQnV4LV9CR25fWnNDT2FQamZqOXZURlYwWGpfVy12QlhEeldsVnBEWHFSNnJjeFhBR2Jsd0xJdjRpSnhjUFpScnFJbEhGcmtldUlraFhGNGZrYzJwQ0FablRHSzdZRUlmM2x1WWtRU2hhOFloWG9ESHBnUlNwYmRteHJyQmp6VGFWYw",
       "headline": "Newly elected Virginia congresswomen make affordable healthcare a top priority",
       "outlet": "13News Now (WVEC)",
@@ -98,6 +112,20 @@
       "official": false,
       "date": "2026-11-24T21:58:08.000Z",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVZPa3dyTHU0eVZ2Z1FnNjFqMTltSFpfM3JSNS1haVpsX1V5VGUtWXJvTDFCYUNvc0lYMWJTR0pUa1VHcGhuRUlEdHBBSDF0WVA5cGItVUpPSEw2X0JodlItLU5iTjNxMDJ5cEFpQUJLLXJ5OEVnY08zdEFkSHFKX3NqTGMtYWFQb3VxaDJKSkpXLUdUY3RITlFKTTBHdlB3Ty1ISDdhYlZoTG5NVGdjTG5fY3p3cC1qY1VaNWV1b2RPYnMtNFFzRXJMV0loYjQ?oc=5",
+      "candidates": [
+        "luria"
+      ],
+      "tags": []
+    },
+    {
+      "id": "CBMihwFBVV95cUxQVjFWM0pzN3lscE9LZ21NVjlHZVR2UF8zeVFBVzJsZ2g4eUFxdzVFV19MdmlUc2tZUkJmNHg2V3UzZFBtRDVxRl83MjJVRXhYbTNJaV9iM1hNRnFUWFpfRE05eWpNeGtBeXZaM1kwTHJPbml1R3l2MDNxZDgtS2FGcWRVMU12a3c",
+      "headline": "Elaine Luria, Shannon Taylor vow to tackle healthcare costs, Medicaid changes",
+      "outlet": "Yahoo",
+      "outlet_domain": "yahoo.com",
+      "local": false,
+      "official": false,
+      "date": "2026-11-24T21:58:08.000Z",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVjFWM0pzN3lscE9LZ21NVjlHZVR2UF8zeVFBVzJsZ2g4eUFxdzVFV19MdmlUc2tZUkJmNHg2V3UzZFBtRDVxRl83MjJVRXhYbTNJaV9iM1hNRnFUWFpfRE05eWpNeGtBeXZaM1kwTHJPbml1R3l2MDNxZDgtS2FGcWRVMU12a3c?oc=5",
       "candidates": [
         "luria"
       ],
@@ -677,6 +705,20 @@
       "tags": []
     },
     {
+      "id": "CBMimwFBVV95cUxPc0RneHE2TGVjZUpnTmR1TEZvcHRLVkNpWUZ3QVdYOThEejZmSDU0YmVuaTFpdTFIak4wUjh6ZHZmNVZ3UjV5Y3dOMEhSMGk4WGRlVGM1R0FXcXh5azhIeU1NVXQ5czVqZDVRNXQxYU10OVh4T3NKLXliNXdWSUVZMTV3U2IteUIzbnQxVnk5cV9YUF80M09GMUtfNA",
+      "headline": "VA-02: Elaine Luria (D)",
+      "outlet": "The Well News",
+      "outlet_domain": "thewellnews.com",
+      "local": false,
+      "official": false,
+      "date": "2026-11-04T12:59:15.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc0RneHE2TGVjZUpnTmR1TEZvcHRLVkNpWUZ3QVdYOThEejZmSDU0YmVuaTFpdTFIak4wUjh6ZHZmNVZ3UjV5Y3dOMEhSMGk4WGRlVGM1R0FXcXh5azhIeU1NVXQ5czVqZDVRNXQxYU10OVh4T3NKLXliNXdWSUVZMTV3U2IteUIzbnQxVnk5cV9YUF80M09GMUtfNA?oc=5",
+      "candidates": [
+        "luria"
+      ],
+      "tags": []
+    },
+    {
       "id": "CBMi7gFBVV95cUxQTmpUMk1GUE5NRDZsMTJEU3kyUDV6LWtuYmRMd0xua1poZkI3YUl1dGpGSlFiZERJajZDX0xwR0hhTFkwU2JtX0xlZnBGckxibW8tY2ZIUEJkbnFoLVFYRVpiV3ptQUJOdmdIbklkOG5ZQTM1VGhYbHh2bE42b091bDd3ekZHZnpQUElpcXFweURhUnlZRENyZy1VeTVtdXBCMXJhZTlKSVF1SUhyLXl2Q09pb09SR0w2WHh5SXVneXNsaEN1Tktid0Y2WDQ0LVBvZDF3QkI1ZkIwYmFSWFh6b01tVkYyR0xScVNycjdR",
       "headline": "Elaine Luria defeats Jen Kiggans, wins back Virginia’s 2nd District seat",
       "outlet": "13News Now (WVEC)",
@@ -731,6 +773,20 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWUcwUHk4Q2RZeE52cVQ1X1VhbXp4eGR4VFpCUHNVZktubloyZ0RTSWhtSWRUeG9Qb2xfZm1vVWNzM0t5c0NGRkZTZ1NZeFpCWUhoVEpRX2ozQ0E0Si1zbHlPbmc2XzlRREtMRGxzTUZwOHhwRXZ3MjRYOHhrajFnVGFEekx3cVJzVUROcjdkR1RwTDBsSnFNWg?oc=5",
       "candidates": [
         "kiggans",
+        "luria"
+      ],
+      "tags": []
+    },
+    {
+      "id": "CBMipwFBVV95cUxONk9VdmZNN2hSTmVCUGRDY3d6d0lqbmNjRGpxWXp1bENCT19iZnVFbmNxMzFmdkIxbWtiOFhRTnVyekREcFRpSVpuZk8tZVkwcndZUklob1BMMm0wM2JhdGJFZ3lua0FZRmxfNVVnQUFfR3pMRk5lRmR6c2R2MzYyZGFBbV9ZMHNKeGFnaDQxYW42c3YzOHN6aC04eUsxazh4QTRSbXlJcw",
+      "headline": "Pro-Israel Jewish Dem wins back her former Virginia congressional seat",
+      "outlet": "JNS",
+      "outlet_domain": "jns.org",
+      "local": false,
+      "official": false,
+      "date": "2026-11-04T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONk9VdmZNN2hSTmVCUGRDY3d6d0lqbmNjRGpxWXp1bENCT19iZnVFbmNxMzFmdkIxbWtiOFhRTnVyekREcFRpSVpuZk8tZVkwcndZUklob1BMMm0wM2JhdGJFZ3lua0FZRmxfNVVnQUFfR3pMRk5lRmR6c2R2MzYyZGFBbV9ZMHNKeGFnaDQxYW42c3YzOHN6aC04eUsxazh4QTRSbXlJcw?oc=5",
+      "candidates": [
         "luria"
       ],
       "tags": []
@@ -1445,7 +1501,8 @@
       "date": "2026-11-03T08:00:00.000Z",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcDE1WDJYVExwcXQyLWF4cFpPWjZiOERlTGxkVHhCbmVmTm1keEJnTTl3d2FoU25FRFl0U1VuUHk2clhXUVdsNzY1Rzh4ZGVZakJCR3Boa29GbFFEcHI4Ui1ydWNCYVZLR0VoeVNSQlFNdDQ3VWFqWFBvTl9hNkYwZHJUcFJyaW15MG13VWdYeDR3YVFz0gGaAUFVX3lxTE9qU29qb1VqWFpwUW5ubEZIWDlCRk9SMU0xMGVLd2wyNFRkM191VUtKNE15UFdHcWFBRWh1d3l2MGNwOEtHQUdLZFVhZVlWbHpEY0ItXzdIWUc5QkszWG9HaXhPUDY2UVdhNU5haC1DUUZXSTJYNVpmbEV5aGlNUEE4Uk5hRDVybWpfQ2w3Tk1KODlMNTlzSWZCRWc?oc=5",
       "candidates": [
-        "kiggans"
+        "kiggans",
+        "luria"
       ],
       "tags": []
     },
@@ -2114,137 +2171,6 @@
       "official": false,
       "date": "2026-10-29T21:21:26.000Z",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU0lSdlljcGRsaDU0a192TEVCRlgzN3hhWFJjQWFKd1R0ZTdOMDR2Z2tZNks5c1dGVTRxSWpwZWVnWHk0M0JFRGxSbmw0c3ZEYzhGUDBTZUtKR09aUFM2cnRHNXJXdlVwQ182Q0JLUjFZVEZVQjNiX3ZWVzRXNWx6V0JhaENidzhyX3A4N2o2RXlnNlplX21md28xSnpnUUhpY29qSkJQN2RyUWJIUm44VHM2OVBGajTSAbwBQVVfeXFMUGFOZUtyNkdlZjRuN1FpeTEtbGJuQXY4S3dtUHNuTXpSQkFBMm5lczluczJXXy1xcUhWQUFJVW1TLTFTSVhLLUZaNnFUTEl5eGxXVXF5eGFMeG1wOWlUVFljbFhVUXRlUEFBdE4yU182ZC1EUXo5QlF4RHNQd3dBeWJYNDFtZUl2eHdRanZQLUJsdHkwSHJYd1pocUdzWDNFamlDTFFkalFFbmVWR0tUQWdGQ1JURHNDdFJXWFk?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiwwFBVV95cUxNN1p3SzlMakJpZnZjQjNBOUpwall3dEpuZ19seExtVVU3OEFzU25Yay1rVG14SjhvUXZIMjZqY1lEb1BGT3VNUlFjX3BKWXZrRVd3emxIcVlvWVFoT2FCVTliWmhYd1NhakJoZ3JaWjdidGFWZzE0bzZXVFRGQ3pWbzJiUE5uQUI4UngtczhmYkJBQ283RXEtcFE2UXNKeVlFMlhZLWp3SjFLcThjMnJTWExtdXJRNC1LNVhEYkRiYzhiV1U",
-      "headline": "Kiggans and Luria clash over issues in 2nd Congressional District rematch",
-      "outlet": "WTKR (News 3)",
-      "outlet_domain": "wtkr.com",
-      "local": true,
-      "official": false,
-      "date": "2026-10-29T18:29:20.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1p3SzlMakJpZnZjQjNBOUpwall3dEpuZ19seExtVVU3OEFzU25Yay1rVG14SjhvUXZIMjZqY1lEb1BGT3VNUlFjX3BKWXZrRVd3emxIcVlvWVFoT2FCVTliWmhYd1NhakJoZ3JaWjdidGFWZzE0bzZXVFRGQ3pWbzJiUE5uQUI4UngtczhmYkJBQ283RXEtcFE2UXNKeVlFMlhZLWp3SjFLcThjMnJTWExtdXJRNC1LNVhEYkRiYzhiV1U?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMipAFBVV95cUxOLU16VWFHZjAwbUdsS3pZWU01YV9BOGlmNk5DdkZOZlRZLXR4YWVBNEFpbVB4Mm1HdGlFMUlTcTJqUVA1VEUtWjlrX0I0QWNINktDTWRxMlhQeEZaRHp5RzhGQVFnTUI1NE84amJqeVRiMm9JQU96VmlKTU1GWUpKVjF3b2xtcGdqT1VoS3M4azRfZE1wbVFiNlpfSUx0MTBNSnh1VA",
-      "headline": "Kiggans, Luria differ on costs in Virginia House race",
-      "outlet": "The Black Chronicle",
-      "outlet_domain": "blackchronicle.com",
-      "local": false,
-      "official": false,
-      "date": "2026-10-29T17:45:13.000Z",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLU16VWFHZjAwbUdsS3pZWU01YV9BOGlmNk5DdkZOZlRZLXR4YWVBNEFpbVB4Mm1HdGlFMUlTcTJqUVA1VEUtWjlrX0I0QWNINktDTWRxMlhQeEZaRHp5RzhGQVFnTUI1NE84amJqeVRiMm9JQU96VmlKTU1GWUpKVjF3b2xtcGdqT1VoS3M4azRfZE1wbVFiNlpfSUx0MTBNSnh1VA?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMihgFBVV95cUxPX2E2dHFwQUM4Z004VHZPZFZnRm9vNTFBdkd1dV9KWmcxZ2lOYXU5YS1RalBiNmxWVlN5RlJ6ZG96NVZyUWREVEltZ2ZGMTBwQnphb0JsQzFIUFV0eDdQblVZU0htMGFWS2I5dTdpc3ZmN0F2X1lZbV9SWmw3RFctb29Da1gxdw",
-      "headline": "Kiggans, Luria differ on costs in Virginia House race",
-      "outlet": "AOL.com",
-      "outlet_domain": "aol.com",
-      "local": false,
-      "official": false,
-      "date": "2026-10-29T16:00:41.000Z",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX2E2dHFwQUM4Z004VHZPZFZnRm9vNTFBdkd1dV9KWmcxZ2lOYXU5YS1RalBiNmxWVlN5RlJ6ZG96NVZyUWREVEltZ2ZGMTBwQnphb0JsQzFIUFV0eDdQblVZU0htMGFWS2I5dTdpc3ZmN0F2X1lZbV9SWmw3RFctb29Da1gxdw?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMilAFBVV95cUxPQVI5bXh1LUpRbW5aSTVDeldXd0FDOWoxRHYzSjlvWHQ5cEV1SUlueFFTRGVTT2lTalVYcjVYcFBRUWdfUXJhWEJqdllvbVJ0UXdhSUx2d1VmRldVSHByTU1LT1VLVmtFc3FZd05OWEZYY0ZRRnlsSGlEd09sa3J2b050RFZXNGNZcW9tdUgzSHpVZC1X0gGaAUFVX3lxTE1wY3R6YWtmbW8zTmxTeFFjX3BYajZfUjJvRXRWbWFMeVVWV3pMTFkydkpLQTFIZnJpTGtwZng4cW1WUVVsc2RpbHowTmFFOG9PR0M0WnVOdjkxT2d6dkplSmFDQUNOa2hubDgwQWVhelZOZ1RaR01YNUwyejQ5RjhDN1F1T1BBblZlZjBTRUFoQ3VmRy1wYVVmMWc",
-      "headline": "Kiggans, Luria differ on costs in Virginia House race",
-      "outlet": "The Center Square",
-      "outlet_domain": "thecentersquare.com",
-      "local": false,
-      "official": false,
-      "date": "2026-10-29T15:47:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVI5bXh1LUpRbW5aSTVDeldXd0FDOWoxRHYzSjlvWHQ5cEV1SUlueFFTRGVTT2lTalVYcjVYcFBRUWdfUXJhWEJqdllvbVJ0UXdhSUx2d1VmRldVSHByTU1LT1VLVmtFc3FZd05OWEZYY0ZRRnlsSGlEd09sa3J2b050RFZXNGNZcW9tdUgzSHpVZC1X0gGaAUFVX3lxTE1wY3R6YWtmbW8zTmxTeFFjX3BYajZfUjJvRXRWbWFMeVVWV3pMTFkydkpLQTFIZnJpTGtwZng4cW1WUVVsc2RpbHowTmFFOG9PR0M0WnVOdjkxT2d6dkplSmFDQUNOa2hubDgwQWVhelZOZ1RaR01YNUwyejQ5RjhDN1F1T1BBblZlZjBTRUFoQ3VmRy1wYVVmMWc?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMinAFBVV95cUxPQ1ByZE5QcUhqa08zUzBJSGJIOEhjaHAzTVBuNU9jbGl4bWVKZHlPR3huWkU5UlVaWUJjUXpKdHFXeVUzZnozZTcybGFiZENzd2hqNmo2Ul9CS1NMdmZzSEt1WWI5MVhadExrZXNLN0k2aXJITHNqTy1pcU93RThrVnlJQ005RzdoSGRsd3hIV3JYbnVaU0NRakZ1U2k",
-      "headline": "Virginia Beach rally planned to protest Medicaid, SNAP changes in Trump-backed bill",
-      "outlet": "WTKR (News 3)",
-      "outlet_domain": "wtkr.com",
-      "local": true,
-      "official": false,
-      "date": "2026-10-29T15:41:06.000Z",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ1ByZE5QcUhqa08zUzBJSGJIOEhjaHAzTVBuNU9jbGl4bWVKZHlPR3huWkU5UlVaWUJjUXpKdHFXeVUzZnozZTcybGFiZENzd2hqNmo2Ul9CS1NMdmZzSEt1WWI5MVhadExrZXNLN0k2aXJITHNqTy1pcU93RThrVnlJQ005RzdoSGRsd3hIV3JYbnVaU0NRakZ1U2k?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMijgJBVV95cUxPUWQ4R1JSZTdzM0JLaGlTWWtIdWNCUlZUY21wWEFvOTg2WEdyMzNYVXo1ZHFPM2JCdklsUGROS3RTVWN2X09tT1dvSzd5eFlPc2Q2OUpVSk5vV1BuWnE0cmNSNzdYcmdXZ0ZLR3UwZTB0YnYtSUctQnlhMW5nVnBRdjk3dXgzbi00Smd0SjNIMmkxOTJEX0dTelNtNkFyNTNkS0t3WGg2Q2VUSDdOUTlycmN1VHFNZXNzbGlId0IwZkhPUGc4VnhQejZrcDJLX3dqV2NkWlRKMTl3dmNNYlFhRVM5YVhQM0pXVHdhNm8zZ0ZsWnZMUmlnZzdORlVabUcza1FGQ0tpVTVURlZMVkE",
-      "headline": "Days before election, Kiggans makes case for another term in Virginia's 2nd District",
-      "outlet": "13News Now (WVEC)",
-      "outlet_domain": "13newsnow.com",
-      "local": true,
-      "official": false,
-      "date": "2026-10-29T03:26:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPUWQ4R1JSZTdzM0JLaGlTWWtIdWNCUlZUY21wWEFvOTg2WEdyMzNYVXo1ZHFPM2JCdklsUGROS3RTVWN2X09tT1dvSzd5eFlPc2Q2OUpVSk5vV1BuWnE0cmNSNzdYcmdXZ0ZLR3UwZTB0YnYtSUctQnlhMW5nVnBRdjk3dXgzbi00Smd0SjNIMmkxOTJEX0dTelNtNkFyNTNkS0t3WGg2Q2VUSDdOUTlycmN1VHFNZXNzbGlId0IwZkhPUGc4VnhQejZrcDJLX3dqV2NkWlRKMTl3dmNNYlFhRVM5YVhQM0pXVHdhNm8zZ0ZsWnZMUmlnZzdORlVabUcza1FGQ0tpVTVURlZMVkE?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiwAFBVV95cUxQYlhWZmgxRWZzODhDaGRsY3VjdDVJbFFfMGdoN3h4VmUxUk9QeHp3Qko0U2c0TThyWkNmZ1ZQaG80dWlYNmptOE40eVRDU0U5SFBjTGZVNGpCNGx1aEY4RFJJeGN5OTBuZzcwbGZUbHZ0djZtS0EzeXJmX1ZLU1VxcW5qY2ItYkFMZDhDRno2R25vWWhUM3Fpd1Y1NDdmclh2SDBxVHNhRGY4aXpMWUJxTlc3c1RlQzI1LUljOWNMQnY",
-      "headline": "Rep. Jen Kiggans encourages voters in final push ahead of midterms",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "outlet_domain": "newsbreak.com",
-      "local": false,
-      "official": false,
-      "date": "2026-10-29T03:08:50.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYlhWZmgxRWZzODhDaGRsY3VjdDVJbFFfMGdoN3h4VmUxUk9QeHp3Qko0U2c0TThyWkNmZ1ZQaG80dWlYNmptOE40eVRDU0U5SFBjTGZVNGpCNGx1aEY4RFJJeGN5OTBuZzcwbGZUbHZ0djZtS0EzeXJmX1ZLU1VxcW5qY2ItYkFMZDhDRno2R25vWWhUM3Fpd1Y1NDdmclh2SDBxVHNhRGY4aXpMWUJxTlc3c1RlQzI1LUljOWNMQnY?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiigFBVV95cUxQa1ZXaDUzSTdaYmM3MGJud2U5bVlSZS00SjZPWGVBOU04RTBnSS1RWkhKODVHVHdxRzRNbjhVdXBKREJSVnRPUWFFZW9UbVg0VGtZcjdXTDZDRmc3dVFVUmRkRDZOUkN2aWtJVWNnVDRuN0QxWXZKOFBEVm1hYkpuUHJac0UzSlk1X1E",
-      "headline": "Rep. Jen Kiggans encourages voters in final push ahead of midterms",
-      "outlet": "Yahoo",
-      "outlet_domain": "yahoo.com",
-      "local": false,
-      "official": false,
-      "date": "2026-10-29T03:08:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa1ZXaDUzSTdaYmM3MGJud2U5bVlSZS00SjZPWGVBOU04RTBnSS1RWkhKODVHVHdxRzRNbjhVdXBKREJSVnRPUWFFZW9UbVg0VGtZcjdXTDZDRmc3dVFVUmRkRDZOUkN2aWtJVWNnVDRuN0QxWXZKOFBEVm1hYkpuUHJac0UzSlk1X1E?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMi7wFBVV95cUxQLWdWS0FTZjA1UEVCRG95MkJZMmJYS2V6YVZHNV94cTd0dUs1Qy04RkJrd3JMNXpuS2tYNFlBRVQxaXFRdTJBM0RTd0lXTkVZZExIQXI1YVBlejlsYzBFeDFhaUp6aHdaMkV0b1lCM3Jjc0NJdkdIT0lGMktkaUlEd2hXNGVxV04tYTJOaE1JSmJBbndjOVRXU3B3NlJrcEhseDZzU1ZFa2ZMMWhhbldVMjRieXRaTkQ4dlpKWFFJcERYVkZQVE1ZZ2ZyZVduUHBDSzdUeGk2anVQS0VRSGREeEExUUJWRDhjbFlCc2x4bw",
-      "headline": "Rep. Jen Kiggans encourages voters in final push ahead of midterms",
-      "outlet": "13News Now (WVEC)",
-      "outlet_domain": "13newsnow.com",
-      "local": true,
-      "official": false,
-      "date": "2026-10-29T03:08:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQLWdWS0FTZjA1UEVCRG95MkJZMmJYS2V6YVZHNV94cTd0dUs1Qy04RkJrd3JMNXpuS2tYNFlBRVQxaXFRdTJBM0RTd0lXTkVZZExIQXI1YVBlejlsYzBFeDFhaUp6aHdaMkV0b1lCM3Jjc0NJdkdIT0lGMktkaUlEd2hXNGVxV04tYTJOaE1JSmJBbndjOVRXU3B3NlJrcEhseDZzU1ZFa2ZMMWhhbldVMjRieXRaTkQ4dlpKWFFJcERYVkZQVE1ZZ2ZyZVduUHBDSzdUeGk2anVQS0VRSGREeEExUUJWRDhjbFlCc2x4bw?oc=5",
       "candidates": [
         "kiggans",
         "luria"
