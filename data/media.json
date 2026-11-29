@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:23:39.211Z",
+  "updated_at": "2026-11-29T20:44:23.005Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -2060,122 +2060,6 @@
       "tags": [
         "poll"
       ]
-    },
-    {
-      "id": "CBMilAFBVV95cUxPSTQ4OFZrdklQdEJTVmN1UC1lajIzbEVhUUFLRHVKYmpvQ2UwQXlaMlZ0cm9BWDM4LVhnelV0cDRmRjIycWxNQ29leHh0bmVoT05nQkVhbm9DNjNBSk43QzdKM09EYWkwSmZtdDhDTlIyRDY0b3RibUdUa0U1WXRvNEszRWtIUEc3TmxWeUxlY01Rb2o00gGaAUFVX3lxTE15YmlJMkFaYl9PTTVoekJBU2ZoRUR0STdRUlBvNzBKWDM4V05vWC1ielRyNUFvREJYRDFmRnpsRExkVGdZeDYyemhVaUF2RE1fanBSRGo0WUJNa0JFaWh0eFZYeEh0RFJodkstS2Y4OS1KQmotQU93X3l5NFZHZ2IzamdUTXVRaklZZVNuaVVHdXJ1VmNlYXhIX0E",
-      "headline": "Live results: Elaine Luria faces Jen Kiggans in Virginia’s 2nd District race",
-      "outlet": "NewsNation",
-      "outlet_domain": "newsnationnow.com",
-      "local": false,
-      "official": false,
-      "date": "2026-10-30T19:53:14.000Z",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSTQ4OFZrdklQdEJTVmN1UC1lajIzbEVhUUFLRHVKYmpvQ2UwQXlaMlZ0cm9BWDM4LVhnelV0cDRmRjIycWxNQ29leHh0bmVoT05nQkVhbm9DNjNBSk43QzdKM09EYWkwSmZtdDhDTlIyRDY0b3RibUdUa0U1WXRvNEszRWtIUEc3TmxWeUxlY01Rb2o00gGaAUFVX3lxTE15YmlJMkFaYl9PTTVoekJBU2ZoRUR0STdRUlBvNzBKWDM4V05vWC1ielRyNUFvREJYRDFmRnpsRExkVGdZeDYyemhVaUF2RE1fanBSRGo0WUJNa0JFaWh0eFZYeEh0RFJodkstS2Y4OS1KQmotQU93X3l5NFZHZ2IzamdUTXVRaklZZVNuaVVHdXJ1VmNlYXhIX0E?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMi5AFBVV95cUxQd1ZYZWl5QlJuQy0zaHNuUE5pelpCRlh0VlEtMFRlVFFlTWR1OXJKczhXNUw2SHhjZUpmZnpjNlJ6Ym40elpFN0RxQ3ZsUkFDa2VxSVlOTkU5OURaSkpCVjVwYVZWY2ZqNmljSlJtQ0hPUWVwMG1RSWE2TFhLTVVfQTU5M2gtUWN1T0tJV2VQQUlmeUtKNUZQQVoyX3k0OFFVV1lEdHlNT3ZpRmJ2NzdsRl9lMUJCSGVHUEJpWkJFQ29BWTVMNnphYVAtQi1Rd05lTGJSYTFpYXdKRmtoZG1YdHZmOUE",
-      "headline": "Dem Leader Hakeem Jeffries (NY) Rallies with U.S. House Candidate Elaine Luria (D-VA) in Virginia Beach, VA",
-      "outlet": "C-SPAN",
-      "outlet_domain": "c-span.org",
-      "local": false,
-      "official": false,
-      "date": "2026-10-30T19:39:46.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd1ZYZWl5QlJuQy0zaHNuUE5pelpCRlh0VlEtMFRlVFFlTWR1OXJKczhXNUw2SHhjZUpmZnpjNlJ6Ym40elpFN0RxQ3ZsUkFDa2VxSVlOTkU5OURaSkpCVjVwYVZWY2ZqNmljSlJtQ0hPUWVwMG1RSWE2TFhLTVVfQTU5M2gtUWN1T0tJV2VQQUlmeUtKNUZQQVoyX3k0OFFVV1lEdHlNT3ZpRmJ2NzdsRl9lMUJCSGVHUEJpWkJFQ29BWTVMNnphYVAtQi1Rd05lTGJSYTFpYXdKRmtoZG1YdHZmOUE?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMi6AFBVV95cUxNVWxaRVhGeWdRTGxsT2dIRVhvMElTUUJGUmFaZU0tS1ROd2hWckhudmlPbkluQjJWRnM1MGNBdmlWajN3NjQwWk85YkRPbGxDTXBVUjM2ZnBvUExnb0dvVzdqVFhFZDE2YnN5bDFJR0xIOTN4VXgtY0t3RTBDSm5NWmtLNzQyWjRKc2owY2pGSTZaTjIwUDJKNG1yNVZ4MlN3djZfUFVleElrdFUtbWl4b3JlcEpwZkx4NFdQYkZyUWo0S1h5QV8wcDJyckdnWEVDNW1hdUJIT3R1Ri0wQzdoZVNmaW51SGVs",
-      "headline": "Minority Leader Hakeem Jeffries Campaigns with U.S. House Candidate Elaine Luria (D-VA) in Virginia Beach",
-      "outlet": "C-SPAN",
-      "outlet_domain": "c-span.org",
-      "local": false,
-      "official": false,
-      "date": "2026-10-30T19:31:14.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVWxaRVhGeWdRTGxsT2dIRVhvMElTUUJGUmFaZU0tS1ROd2hWckhudmlPbkluQjJWRnM1MGNBdmlWajN3NjQwWk85YkRPbGxDTXBVUjM2ZnBvUExnb0dvVzdqVFhFZDE2YnN5bDFJR0xIOTN4VXgtY0t3RTBDSm5NWmtLNzQyWjRKc2owY2pGSTZaTjIwUDJKNG1yNVZ4MlN3djZfUFVleElrdFUtbWl4b3JlcEpwZkx4NFdQYkZyUWo0S1h5QV8wcDJyckdnWEVDNW1hdUJIT3R1Ri0wQzdoZVNmaW51SGVs?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMizAFBVV95cUxNZ3JpVk9LMWxBb3RWMlVVeGV0aVhSa18tY1NBLXl6UWNTX2E0ZnlxUlc4OUMxa1c0LThkcENGNV9fcklteGJGaE5fZHo2b2k1TlkzeGhjNUxmcWpNWHhocHZDMTFXMjM0M3JRNmlYS1k1THIxVmlza3RKbmdYZHBhX0FrYi1YbFQ3eU5VNVMyS3NkQ2toRXQ0Mk5PeXotMjdYUnRualVHdFkxVDJ5N3hqcm4yMlZGZVhfdHg2N1B1QlZSeW5VWncyLWt4aXA",
-      "headline": "Two Navy Veterans, One Flooding District: Why Sea-Level Rise Matters in Kiggans vs. Luria",
-      "outlet": "Mother Jones",
-      "outlet_domain": "motherjones.com",
-      "local": false,
-      "official": false,
-      "date": "2026-10-30T11:31:28.000Z",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ3JpVk9LMWxBb3RWMlVVeGV0aVhSa18tY1NBLXl6UWNTX2E0ZnlxUlc4OUMxa1c0LThkcENGNV9fcklteGJGaE5fZHo2b2k1TlkzeGhjNUxmcWpNWHhocHZDMTFXMjM0M3JRNmlYS1k1THIxVmlza3RKbmdYZHBhX0FrYi1YbFQ3eU5VNVMyS3NkQ2toRXQ0Mk5PeXotMjdYUnRualVHdFkxVDJ5N3hqcm4yMlZGZVhfdHg2N1B1QlZSeW5VWncyLWt4aXA?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMixwFBVV95cUxOVG5nZXYtdWpPa2VDX0l5N3RYVmhhOU9mMXBHOTBoeWRYcE9qdkl5SC1KWVp2c0FKdjQyc0c2Y0Y4OFlGLXRtZlNQSGRXNlFWdlZ0Mm5XQUdvN1Q3eENZdjNIT1FyWUYtMy1hMVV1Y0Q1dGR0RUNxcHVJQ2Y5ejdzM2NzUi15S1lUcVZhR0dvZkJUbnR5UGlmdjFjYWJwZXB0aDJMYlYtSFpfZ0tYX01RbnkxMkRkWUMtVUxHNm1wU0tDMHI3ZHRv",
-      "headline": "Virginia's 2nd Congressional District: Kiggans and Luria",
-      "outlet": "WBOC TV",
-      "outlet_domain": "wboc.com",
-      "local": false,
-      "official": false,
-      "date": "2026-10-30T00:28:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVG5nZXYtdWpPa2VDX0l5N3RYVmhhOU9mMXBHOTBoeWRYcE9qdkl5SC1KWVp2c0FKdjQyc0c2Y0Y4OFlGLXRtZlNQSGRXNlFWdlZ0Mm5XQUdvN1Q3eENZdjNIT1FyWUYtMy1hMVV1Y0Q1dGR0RUNxcHVJQ2Y5ejdzM2NzUi15S1lUcVZhR0dvZkJUbnR5UGlmdjFjYWJwZXB0aDJMYlYtSFpfZ0tYX01RbnkxMkRkWUMtVUxHNm1wU0tDMHI3ZHRv?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMijAFBVV95cUxOTDVpdEYyYTVFU2twaEM2czFjNmVfejdmb2puM3pUUjJuNW8zLWFrdVowenBiRmM3SmxNeVdSc2NkdzZiSXZjb2VuWng3UDFEZkd6M1g5Q1Y0WndjbURsal9XRENBc1dfOWxId21kdHZqcTdLb1dUV1lXU2tNYmlGNmhDZTVFU2NPaUNBdA",
-      "headline": "Nearly $26.5M spent on ads in Kiggans-Luria race",
-      "outlet": "WAVY",
-      "outlet_domain": "wavy.com",
-      "local": true,
-      "official": false,
-      "date": "2026-10-29T22:27:34.000Z",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTDVpdEYyYTVFU2twaEM2czFjNmVfejdmb2puM3pUUjJuNW8zLWFrdVowenBiRmM3SmxNeVdSc2NkdzZiSXZjb2VuWng3UDFEZkd6M1g5Q1Y0WndjbURsal9XRENBc1dfOWxId21kdHZqcTdLb1dUV1lXU2tNYmlGNmhDZTVFU2NPaUNBdA?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMikAFBVV95cUxQR3dmQXgtZ0E0b2ppMnhJTWlaYnFNNlNodlNubEpTd2xXaHBrZG9TWlBLTWVWeFJ4cmFKX0FxZzdQcnJ5dXpERTVVSG1lN0E4amRESjJpNWNQd1Y4ZFg4Yy13SW9MYW0wTGZ4T1Vtd2NaUkM1Y3BKRThIa0pQRFgwMENlcUxYSHB5WksxZmNnbUQ",
-      "headline": "Truth Tracker: Millions spent in Kiggans-Luria race",
-      "outlet": "WAVY",
-      "outlet_domain": "wavy.com",
-      "local": true,
-      "official": false,
-      "date": "2026-10-29T21:52:01.000Z",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR3dmQXgtZ0E0b2ppMnhJTWlaYnFNNlNodlNubEpTd2xXaHBrZG9TWlBLTWVWeFJ4cmFKX0FxZzdQcnJ5dXpERTVVSG1lN0E4amRESjJpNWNQd1Y4ZFg4Yy13SW9MYW0wTGZ4T1Vtd2NaUkM1Y3BKRThIa0pQRFgwMENlcUxYSHB5WksxZmNnbUQ?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMitwFBVV95cUxNU0lSdlljcGRsaDU0a192TEVCRlgzN3hhWFJjQWFKd1R0ZTdOMDR2Z2tZNks5c1dGVTRxSWpwZWVnWHk0M0JFRGxSbmw0c3ZEYzhGUDBTZUtKR09aUFM2cnRHNXJXdlVwQ182Q0JLUjFZVEZVQjNiX3ZWVzRXNWx6V0JhaENidzhyX3A4N2o2RXlnNlplX21md28xSnpnUUhpY29qSkJQN2RyUWJIUm44VHM2OVBGajTSAbwBQVVfeXFMUGFOZUtyNkdlZjRuN1FpeTEtbGJuQXY4S3dtUHNuTXpSQkFBMm5lczluczJXXy1xcUhWQUFJVW1TLTFTSVhLLUZaNnFUTEl5eGxXVXF5eGFMeG1wOWlUVFljbFhVUXRlUEFBdE4yU182ZC1EUXo5QlF4RHNQd3dBeWJYNDFtZUl2eHdRanZQLUJsdHkwSHJYd1pocUdzWDNFamlDTFFkalFFbmVWR0tUQWdGQ1JURHNDdFJXWFk",
-      "headline": "Truth Tracker: Nearly $26.5M spent on ads in Kiggans race with Luria",
-      "outlet": "WAVY",
-      "outlet_domain": "wavy.com",
-      "local": true,
-      "official": false,
-      "date": "2026-10-29T21:21:26.000Z",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU0lSdlljcGRsaDU0a192TEVCRlgzN3hhWFJjQWFKd1R0ZTdOMDR2Z2tZNks5c1dGVTRxSWpwZWVnWHk0M0JFRGxSbmw0c3ZEYzhGUDBTZUtKR09aUFM2cnRHNXJXdlVwQ182Q0JLUjFZVEZVQjNiX3ZWVzRXNWx6V0JhaENidzhyX3A4N2o2RXlnNlplX21md28xSnpnUUhpY29qSkJQN2RyUWJIUm44VHM2OVBGajTSAbwBQVVfeXFMUGFOZUtyNkdlZjRuN1FpeTEtbGJuQXY4S3dtUHNuTXpSQkFBMm5lczluczJXXy1xcUhWQUFJVW1TLTFTSVhLLUZaNnFUTEl5eGxXVXF5eGFMeG1wOWlUVFljbFhVUXRlUEFBdE4yU182ZC1EUXo5QlF4RHNQd3dBeWJYNDFtZUl2eHdRanZQLUJsdHkwSHJYd1pocUdzWDNFamlDTFFkalFFbmVWR0tUQWdGQ1JURHNDdFJXWFk?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
     }
   ]
 }
