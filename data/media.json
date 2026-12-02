@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:45:35.168Z",
+  "updated_at": "2026-12-02T11:00:20.015Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -19,6 +19,21 @@
     "kiggans.house.gov"
   ],
   "items": [
+    {
+      "id": "CBMijwFBVV95cUxQT3pUNGcyLTBlbVN2MzZlWXhVY3ZnTFlFN29zYmVSMTk1ODlmTTV2QUJ2YTNsWGNLVE12QnZianJObHozNVNkQVd0ZVNWR0tsdk1IN1dIQnlDcGtGT1k3Y09zQXJidHp3RFFETjNPT0RxNzhTLTBBNGF4cGdTdElvU1d4MnFJM21BWGlWb3JWdw",
+      "headline": "Elaine Luria (D), Virginia’s 2nd District",
+      "outlet": "Substack",
+      "outlet_domain": "almanacofamericanpolitics.substack.com",
+      "local": false,
+      "official": false,
+      "date": "2026-12-01T15:02:01.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT3pUNGcyLTBlbVN2MzZlWXhVY3ZnTFlFN29zYmVSMTk1ODlmTTV2QUJ2YTNsWGNLVE12QnZianJObHozNVNkQVd0ZVNWR0tsdk1IN1dIQnlDcGtGT1k3Y09zQXJidHp3RFFETjNPT0RxNzhTLTBBNGF4cGdTdElvU1d4MnFJM21BWGlWb3JWdw?oc=5",
+      "candidates": [
+        "kiggans",
+        "luria"
+      ],
+      "tags": []
+    },
     {
       "id": "CBMi-AFBVV95cUxQUnROeGpKdUZ5ME1YZHV0aGJJVVk0VEdtY1JRMk9QNi1SZUZYSnc3T0E3YWh5Q1hlY1pfa0xaYmVLSW10dXB2RUI2U2Z2U3ZmOHhxd1UwVnFWVG5tRkR2cEszQmRSX1drYnloSFRSUk5aSU5FdXZ2bmM0ZUw5TklaTm9aSVh0U3A3YmZiUUNsVUJRTjR2WWNOd0lBcXc2YjdBVzNfQWFrZEg4ZzBYaVlwMGp6T1Z4WEN4TUxGZjhPQkJYNXBWcFlYYVNqdC1CWlZEUC1iZDBiUmdfbE41em5CS0VkTUwzZmxySDNzenZMT2JPcnlFbkgxWA",
       "headline": "Video: Congresswomen-elect Shannon Taylor (D-VA01), Elaine Luria (D-VA02) Vow to Address Healthcare Costs, Coverage Starting on 1/4/27",
@@ -1657,218 +1672,6 @@
       "official": false,
       "date": "2026-11-02T15:57:40.000Z",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRHBwUnY3cy0zQVBSdVpHSnNUSzNhMS1adlZlOTFkeExnY3Q5WXdGZ1dUUVNycDE4UlBlTTJuUTMyS3RRUnN5TUc1dXpDbzVlb0d6VE85YWg4TUFyOUNqRE5iOThRTk84WUhDd3BNbVlhNmFYN1RRQmVVVGVpUEdOLVhRVWRaTE5jWlRiOHlKRFF0d2ZPblE?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMimgFBVV95cUxOel9fTU1qR3dTTHV2RkQ3Y1pHUVpyYW03aUQ1dUl2cGVlNUJRRHRRMFVqV1BTMjJGVUZUYm4xMi1sUC01Q1NjQ2dVazJIX3UyQ2RGSkNzaUVzOE0zeDRxRDM0LXBQU2lhaE82cThhcXpiRWpxNWhpbk9hcE01WWw5Wm9WMVk3WlFlMVZmYS1zYlpkTzFicW82Z3pn",
-      "headline": "Democratic leaders enter the midterms ‘confident and paranoid’",
-      "outlet": "Egypt Independent",
-      "outlet_domain": "egyptindependent.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-02T09:08:06.000Z",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOel9fTU1qR3dTTHV2RkQ3Y1pHUVpyYW03aUQ1dUl2cGVlNUJRRHRRMFVqV1BTMjJGVUZUYm4xMi1sUC01Q1NjQ2dVazJIX3UyQ2RGSkNzaUVzOE0zeDRxRDM0LXBQU2lhaE82cThhcXpiRWpxNWhpbk9hcE01WWw5Wm9WMVk3WlFlMVZmYS1zYlpkTzFicW82Z3pn?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiXEFVX3lxTE1KRXZuemRvVEtEMU93VlpHeDNSZWdGdktPUVdDYlBmRHd1SzJ6aEl1QlhBTkJMTEhmYjUwNGppVlZTeEpJa2hQQ1VqcG42S0ttekQxMU5VNW9wb19a",
-      "headline": "Former Gov. Youngkin (R-VA) touts against current Gov. Spanberger (D-VA) in Virginia Beach Campaign Event",
-      "outlet": "C-SPAN",
-      "outlet_domain": "c-span.org",
-      "local": false,
-      "official": false,
-      "date": "2026-11-02T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KRXZuemRvVEtEMU93VlpHeDNSZWdGdktPUVdDYlBmRHd1SzJ6aEl1QlhBTkJMTEhmYjUwNGppVlZTeEpJa2hQQ1VqcG42S0ttekQxMU5VNW9wb19a?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiXEFVX3lxTE9FVjF0NEZVMTVDZ2ZkWTBndmF0M3B3ODFXTlFic1pVQ2h0UVM5SEdiUFlTM1d3MGhiYUVnNTBQUFZfUVBxQWQtY3N3OHZRdENxMllBbHNoTGNSRVJQ",
-      "headline": "Jen Kiggans on her opponent Elaine Luria and other Virginian Democrats",
-      "outlet": "C-SPAN",
-      "outlet_domain": "c-span.org",
-      "local": false,
-      "official": false,
-      "date": "2026-11-02T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FVjF0NEZVMTVDZ2ZkWTBndmF0M3B3ODFXTlFic1pVQ2h0UVM5SEdiUFlTM1d3MGhiYUVnNTBQUFZfUVBxQWQtY3N3OHZRdENxMllBbHNoTGNSRVJQ?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiXEFVX3lxTFByVXRBUXNnVW1wa1dEZmxwLXI0RFdUbldBbTIwR1NIc09iMEcwVzVjNTR4RkZqQWdOaGFBQWd4Wi1xeUdWSWkySjJOUkt3MzNfY0pvYUU5ZHVfTTdn",
-      "headline": "Speaker Johnson (R-LA) Campaigns for Jen Kiggans (R-VA) on the eve of Election Day",
-      "outlet": "C-SPAN",
-      "outlet_domain": "c-span.org",
-      "local": false,
-      "official": false,
-      "date": "2026-11-02T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByVXRBUXNnVW1wa1dEZmxwLXI0RFdUbldBbTIwR1NIc09iMEcwVzVjNTR4RkZqQWdOaGFBQWd4Wi1xeUdWSWkySjJOUkt3MzNfY0pvYUU5ZHVfTTdn?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMizwFBVV95cUxObWNUOGJwekNGVk1FMmdKSVFXTHdIZVdwbnNyRUV3azEtNmNFTE5YQjJZVVhXcUFxVTVMTGpfYk1reGV0Nzg4Y0JxMEJGbjl3cHQzMG4yUTFfRktma1pOS1ppQnlOMWo5Q3I3RDVvVGU2VHB1NDk1UHh0N01NWlZSdU01cFhzY1dRajB3dllGaGFfSWNNZzJBeTFTWFoycjl2MXZPdW5QdzBEMUQwWmpwQmpCMmhQakc4U0lJamZPYWhTcVZxM0llRm9yZTc2TFU",
-      "headline": "Hampton Roads’ races top political ad spending in Virginia",
-      "outlet": "WHRO",
-      "outlet_domain": "whro.org",
-      "local": true,
-      "official": false,
-      "date": "2026-11-02T05:05:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObWNUOGJwekNGVk1FMmdKSVFXTHdIZVdwbnNyRUV3azEtNmNFTE5YQjJZVVhXcUFxVTVMTGpfYk1reGV0Nzg4Y0JxMEJGbjl3cHQzMG4yUTFfRktma1pOS1ppQnlOMWo5Q3I3RDVvVGU2VHB1NDk1UHh0N01NWlZSdU01cFhzY1dRajB3dllGaGFfSWNNZzJBeTFTWFoycjl2MXZPdW5QdzBEMUQwWmpwQmpCMmhQakc4U0lJamZPYWhTcVZxM0llRm9yZTc2TFU?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMi4gFBVV95cUxPYWs3cjZaUDg1WHV4dFJMNVJEZ0lMUS1kaktlWmUzQXplaV95SFpHbTVjNXJKTUcxZ0JYRWdaMVFvVGNPa3B6MGZhQUhzZUctV3FWZDVSRlZaVnFTT25sWjN2NjRkOWJKUExXOVdGaU9LWndLZ0Rza3RmSnA3SVptQUl0R1VmS3pZZ2pxR29DYTludzNTcjlfQkNWdUxTZVpXVUhJekR5T2owY2NycTRWU1FlYllxRnZFdGRVbUJGTmF0VnE5ZFFGZmRfTVlrSjAwUGZwNjNfSzN6emZiV2hUVGhB",
-      "headline": "Speaker Mike Johnson (R-LA) and Fmr. Gov. Glenn Youngkin (R-VA) Campaign Rally with Rep. Jen Kiggans (R-VA)",
-      "outlet": "C-SPAN",
-      "outlet_domain": "c-span.org",
-      "local": false,
-      "official": false,
-      "date": "2026-11-02T05:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYWs3cjZaUDg1WHV4dFJMNVJEZ0lMUS1kaktlWmUzQXplaV95SFpHbTVjNXJKTUcxZ0JYRWdaMVFvVGNPa3B6MGZhQUhzZUctV3FWZDVSRlZaVnFTT25sWjN2NjRkOWJKUExXOVdGaU9LWndLZ0Rza3RmSnA3SVptQUl0R1VmS3pZZ2pxR29DYTludzNTcjlfQkNWdUxTZVpXVUhJekR5T2owY2NycTRWU1FlYllxRnZFdGRVbUJGTmF0VnE5ZFFGZmRfTVlrSjAwUGZwNjNfSzN6emZiV2hUVGhB?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMisgFBVV95cUxPanpwUmJHTTZqSTdXUnZ4LWR2dlhmdDVoVnJZOGNaTjBRQnpORVVyUEwxTlRHcEVJWm1QSkdOTXBURHpxRVVINk1SUllkZ3NvZjRXeXJaTXcwQTVnVlE5U09xYW9TWXd5TmpJblBUQTJjajdLbTdFYnRWUVVVczRudlBxcGloRWZ4STFrOUY4d0NrRnhUOFZoa1VKQTBRYmFjWVlxcTFtaW13TzRSQm5jSmx3",
-      "headline": "Democratic leaders enter the midterms ‘confident and paranoid’",
-      "outlet": "KQ2",
-      "outlet_domain": "kq2.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-01T20:40:33.000Z",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPanpwUmJHTTZqSTdXUnZ4LWR2dlhmdDVoVnJZOGNaTjBRQnpORVVyUEwxTlRHcEVJWm1QSkdOTXBURHpxRVVINk1SUllkZ3NvZjRXeXJaTXcwQTVnVlE5U09xYW9TWXd5TmpJblBUQTJjajdLbTdFYnRWUVVVczRudlBxcGloRWZ4STFrOUY4d0NrRnhUOFZoa1VKQTBRYmFjWVlxcTFtaW13TzRSQm5jSmx3?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMipgFBVV95cUxQX2dVYm1Cb2FXYmFCT2tValE2ODVFZmlMdHM3c3V4ZzVPUWNUelpLX29SWkxodHgyZnFhSEI2cWtaanQ3VnhCY3JzNEVYYWJXXzNzczNQYWp0cV9sZ09VaFpOdDZWYU5fMVVTaV9vQWR6SUVQdUFtZmE3RFNiQkY0Tlo2aGp3a2QwRmpVMWZvTDF5R3dOTmx0NjA0UzhWaHlzUUUzN3J3",
-      "headline": "Democrat Leader Jeffries Joins Elaine Luria at Rally in Virginia’s 2nd District",
-      "outlet": "The Daily Signal",
-      "outlet_domain": "dailysignal.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-01T18:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2dVYm1Cb2FXYmFCT2tValE2ODVFZmlMdHM3c3V4ZzVPUWNUelpLX29SWkxodHgyZnFhSEI2cWtaanQ3VnhCY3JzNEVYYWJXXzNzczNQYWp0cV9sZ09VaFpOdDZWYU5fMVVTaV9vQWR6SUVQdUFtZmE3RFNiQkY0Tlo2aGp3a2QwRmpVMWZvTDF5R3dOTmx0NjA0UzhWaHlzUUUzN3J3?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiYEFVX3lxTE9lQTlxWUtILUg4NmkzSEpuNFdFTFVtMGpFakRXOUFFekFoVkFwVjhwZWxsM1U5X1BtWGY3SUFqZWptVDZaMFZyOHk0WlR6OGZYaEoySW13R0lxRkFvWjl5cQ",
-      "headline": "Video: Campaigning for Elaine Luria in VA02, Soon-to-Be-Speaker Hakeem Jeffries Vows \"In three days, the American people are going to judge these MAGA extremists and run them out of town\"",
-      "outlet": "Blue Virginia",
-      "outlet_domain": "bluevirginia.us",
-      "local": false,
-      "official": false,
-      "date": "2026-11-01T15:12:47.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lQTlxWUtILUg4NmkzSEpuNFdFTFVtMGpFakRXOUFFekFoVkFwVjhwZWxsM1U5X1BtWGY3SUFqZWptVDZaMFZyOHk0WlR6OGZYaEoySW13R0lxRkFvWjl5cQ?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiUEFVX3lxTFA0MmVhN2p0UFhJQmUxUEg2bXdKUDVaRmN6R3NhUlBqdFBTNS0ta0d4U1RlTURWYnp0alZyajI2eGlPeklrTVpucVc5MTAxVHN1",
-      "headline": "- Blue Virginia",
-      "outlet": "Blue Virginia",
-      "outlet_domain": "bluevirginia.us",
-      "local": false,
-      "official": false,
-      "date": "2026-11-01T15:07:58.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0MmVhN2p0UFhJQmUxUEg2bXdKUDVaRmN6R3NhUlBqdFBTNS0ta0d4U1RlTURWYnp0alZyajI2eGlPeklrTVpucVc5MTAxVHN1?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMixwJBVV95cUxNUVZvSFljdWdZYVZMb0dHb0tsc3hhTm53bXVmS1FObjhLcWRKV1pXNlgxZHg5LWlHeVdXN0UtX250TkQ4NFJMM1Eta2k2ZnZ4TUJjcEJ2dkE5M0ZUZVdEdnJlQVhsNU44WWk2M3Y3SlJRN3pFY1I5Rm5OLVU4bHNRalZIM05IS3pZeHpkWkVWRk9CbDZPUWlnRUZDRVl1eDNobnc4NUxCMXVJeHAxb0d5ZTZ2dUxKNm5ZNmRyeUx4RURIT2Q3Tl9rT083R3h5VkdsSE9ISXNMWk0yRlpHaU1kNTI5cUZLeTQwcTFDaDVtYnpTNk8xTXZzRjFaeXNITnlhblR6NWpCZE14ZmtqRW45QWFCa1Zjd0J4ME50ZzBfQWlxOUgyMkJmSTVuQm1sQjV4R2VmeGR3d3c1Vm9ZMTFsSFcwSnd3NXM",
-      "headline": "House Democratic Leader Hakeem Jeffries Says Democrats Will “Run Pete Hegseth out of Town” After Rallying With Elaine Luria in Virginia Beach Ahead of the Midterms",
-      "outlet": "NewsBreak: Local News & Alerts",
-      "outlet_domain": "newsbreak.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-01T14:27:05.000Z",
-      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNUVZvSFljdWdZYVZMb0dHb0tsc3hhTm53bXVmS1FObjhLcWRKV1pXNlgxZHg5LWlHeVdXN0UtX250TkQ4NFJMM1Eta2k2ZnZ4TUJjcEJ2dkE5M0ZUZVdEdnJlQVhsNU44WWk2M3Y3SlJRN3pFY1I5Rm5OLVU4bHNRalZIM05IS3pZeHpkWkVWRk9CbDZPUWlnRUZDRVl1eDNobnc4NUxCMXVJeHAxb0d5ZTZ2dUxKNm5ZNmRyeUx4RURIT2Q3Tl9rT083R3h5VkdsSE9ISXNMWk0yRlpHaU1kNTI5cUZLeTQwcTFDaDVtYnpTNk8xTXZzRjFaeXNITnlhblR6NWpCZE14ZmtqRW45QWFCa1Zjd0J4ME50ZzBfQWlxOUgyMkJmSTVuQm1sQjV4R2VmeGR3d3c1Vm9ZMTFsSFcwSnd3NXM?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiywFBVV95cUxNRDU2U2hCZ1ZTLURkRUZPV1FzYU41X1RkcGEydnZyUUZ3OVVmUWJ2ZGtydnFYaGxsSUtnb0ljVjI0bGhLR0RBWlRqbGNWNVI1LU1zbHVXRDlmcV9jdDllT1dXX0I0V2Nva0RxV0swY19UUzZTSnVkTjlaME52c0xiR2RrMFJvemhydzFfdEVQTThzMHRmbVB4TjRZR2ZyNmYwdTdpekRfZFZ2VFcwcElOdC04cFFWWEFSUmZMcDlJallQMXpKRlRjRkVWZw",
-      "headline": "Leader Jeffries (D-NY) Rallies With House Candidate Luria (D-VA) in Virginia Beach, VA",
-      "outlet": "C-SPAN",
-      "outlet_domain": "c-span.org",
-      "local": false,
-      "official": false,
-      "date": "2026-11-01T05:23:28.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRDU2U2hCZ1ZTLURkRUZPV1FzYU41X1RkcGEydnZyUUZ3OVVmUWJ2ZGtydnFYaGxsSUtnb0ljVjI0bGhLR0RBWlRqbGNWNVI1LU1zbHVXRDlmcV9jdDllT1dXX0I0V2Nva0RxV0swY19UUzZTSnVkTjlaME52c0xiR2RrMFJvemhydzFfdEVQTThzMHRmbVB4TjRZR2ZyNmYwdTdpekRfZFZ2VFcwcElOdC04cFFWWEFSUmZMcDlJallQMXpKRlRjRkVWZw?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMi9gFBVV95cUxNNTdQYWNCalZWUXp3VlVnVFhRVFIwRG5SQmFFZVdGZWVPMTYxT25oZmV6MTN0cnJObEs0dEZnY3FiM19RTDY4Y3p0d2gxX2dEN2lVWlBpLXJrVkpENlc3Vy1qVjA4YXNDSGs5SXNWUW0tYVhfemhfWFNYN25vX0lqOUN0Y3BjLTQtN0lmUks1RXRQTk85QnRUcmx0TUhBaUVuNkZ5Sm9YbGgyYzdyY0E5TGJRc2M5TUk4bWk2YWROWXhTMjNJZjAxMEtSNFRSSDhSUEthMEExZnpMbjJMbk9EVkplYWM0cldjbFdfLS1meUNQWGpnYWc",
-      "headline": "Luria makes final campaign push as early voting comes to a close",
-      "outlet": "13News Now (WVEC)",
-      "outlet_domain": "13newsnow.com",
-      "local": true,
-      "official": false,
-      "date": "2026-11-01T03:31:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNTdQYWNCalZWUXp3VlVnVFhRVFIwRG5SQmFFZVdGZWVPMTYxT25oZmV6MTN0cnJObEs0dEZnY3FiM19RTDY4Y3p0d2gxX2dEN2lVWlBpLXJrVkpENlc3Vy1qVjA4YXNDSGs5SXNWUW0tYVhfemhfWFNYN25vX0lqOUN0Y3BjLTQtN0lmUks1RXRQTk85QnRUcmx0TUhBaUVuNkZ5Sm9YbGgyYzdyY0E5TGJRc2M5TUk4bWk2YWROWXhTMjNJZjAxMEtSNFRSSDhSUEthMEExZnpMbjJMbk9EVkplYWM0cldjbFdfLS1meUNQWGpnYWc?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMijAFBVV95cUxNREZmQlk5MEYxbGppRVBtT0EzaF9WMGozWXRXOGE0cjRaZUxidmdZZHl5QnBpbno5aFZPcExfd2FlS3kzREpqbElUUnNHOUZ5a19uRkFQenRTOFVkXzlCNjRTemRrMV9PZkdOdDJROHQ2LVZkWGRRdU1YZjJMR2JOSXdlcFY3VFF2VTluSA",
-      "headline": "Luria makes final campaign push as early voting comes to a close",
-      "outlet": "Yahoo",
-      "outlet_domain": "yahoo.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-01T03:31:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNREZmQlk5MEYxbGppRVBtT0EzaF9WMGozWXRXOGE0cjRaZUxidmdZZHl5QnBpbno5aFZPcExfd2FlS3kzREpqbElUUnNHOUZ5a19uRkFQenRTOFVkXzlCNjRTemRrMV9PZkdOdDJROHQ2LVZkWGRRdU1YZjJMR2JOSXdlcFY3VFF2VTluSA?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMi9wFBVV95cUxPUGhROEVEdlc1YWlJRlBIbHlGUGlmRnJXZ1VQSjhRYmh3VTNvMTFKbWtFM1FRODh0dWd1ZmplY0tyZlQwV1J3WkdjVU1uY0h0OE1GQjN1VWdWczhNTkpVUndvRTczTUtNclk4dndDejJMX2xqZ1dKYTVlRVluaWVZUHhpU0FjaUVWejNWd0UwazBwS0R5TmJfYVBxRy1NcFM2YS1nRUdpdEQ2eFF2RlU1cGNBX0I2TXFSLXJRbWNLLUFmSG91dkV1MGZfUkxmeE9PWTBoREhKUldqblVRODl2Uzh2YTZnNUFDNTVkQUJSN1F1MjNYMUJZ",
-      "headline": "Luria rallies voters in Virginia Beach on final day of early voting",
-      "outlet": "13News Now (WVEC)",
-      "outlet_domain": "13newsnow.com",
-      "local": true,
-      "official": false,
-      "date": "2026-11-01T03:22:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUGhROEVEdlc1YWlJRlBIbHlGUGlmRnJXZ1VQSjhRYmh3VTNvMTFKbWtFM1FRODh0dWd1ZmplY0tyZlQwV1J3WkdjVU1uY0h0OE1GQjN1VWdWczhNTkpVUndvRTczTUtNclk4dndDejJMX2xqZ1dKYTVlRVluaWVZUHhpU0FjaUVWejNWd0UwazBwS0R5TmJfYVBxRy1NcFM2YS1nRUdpdEQ2eFF2RlU1cGNBX0I2TXFSLXJRbWNLLUFmSG91dkV1MGZfUkxmeE9PWTBoREhKUldqblVRODl2Uzh2YTZnNUFDNTVkQUJSN1F1MjNYMUJZ?oc=5",
       "candidates": [
         "luria"
       ],
