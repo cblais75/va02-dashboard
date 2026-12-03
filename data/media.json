@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:00:20.015Z",
+  "updated_at": "2026-12-03T15:09:56.439Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -203,6 +203,22 @@
         "luria"
       ],
       "tags": []
+    },
+    {
+      "id": "CBMigwFBVV95cUxPV0RzSmlxM2FXU1NWMzdkTGk0c19PM2ZLVG1lNHdJX3BUSVhQUHBZQnFvbUhfN1hrUWs1a2ItSUFtUGdwZVRzd3VsMm5qUGs5cG9CSHE5c0x3Uy1DbWRPN3hsRnp4bTlPU3R3bWVyZUI3bWs1bk9BbEoxSkNneWUwdGJkSQ",
+      "headline": "Virginia 2nd Congressional District 2026: Latest Polls",
+      "outlet": "The New York Times",
+      "outlet_domain": "nytimes.com",
+      "local": false,
+      "official": false,
+      "date": "2026-11-19T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0RzSmlxM2FXU1NWMzdkTGk0c19PM2ZLVG1lNHdJX3BUSVhQUHBZQnFvbUhfN1hrUWs1a2ItSUFtUGdwZVRzd3VsMm5qUGs5cG9CSHE5c0x3Uy1DbWRPN3hsRnp4bTlPU3R3bWVyZUI3bWs1bk9BbEoxSkNneWUwdGJkSQ?oc=5",
+      "candidates": [
+        "luria"
+      ],
+      "tags": [
+        "poll"
+      ]
     },
     {
       "id": "CBMiygFBVV95cUxOM0Z2UnduV005WTEybEFUME5SMUJSMDZndjdNSnVVN2hGNXEyRkZKYzNoOWFuY21RbWZLSFh0Nnl0V295UHNJcndPUVQxdG11Y0NYdHN3eGVNOFhFdnYwYnhEM2pLRHZTU0FFOGduUTh6ajU4dF81QnA4TnVsNVNwWWdZUmpqMnFTQk5GVjlCSU1UQmg5ZmZycnRmN1NUUlZFelZ0Qmg1ZE9jY1EwOW5ONWM2b2dGV3N2UXhteUJCQzhLVEpoajZuVEJn",
@@ -1430,249 +1446,6 @@
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbkJMVTY5Q3VRTm80cFBtbjVRR1h6QUxGX01NWEFGdE9NejBPekdRMmpWMnBQN3VPWGxHNVpxZ3B0VVhHYTByXzk0blI5ZFByX19NUy1FcHl3OGlGVDNqTS1rclRDNDFUbGwzYndQX3M2TDFXaWFiQnA2X3I4eWt3bDdILS1DS0ZfZDdnME5EeUxYbUlTRDd4ZkpRV1k3aFZHU2RlZkdDZUxHOXREY3Fyb0lmc1JlVC1oX2pSOERRZFJlVmxPVHdpZGIwLS1pbzdRZWNhV0JadUtpbGh1ak53MDFucXAyeWRBeVExZnNza3BDOVhVZGNkdkRONA?oc=5",
       "candidates": [
         "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMihwFBVV95cUxOVmZBREdqYVJjUXhuWjFfXzhCX0gxUUd2aktoV1Y2S0p6dzRtUENaVjJGamNNSmhvRF91M0xyT1ctUHZGblVUV2l3SXR3OFkwMlRjblNteUdoNkhFcVozSXdGaU9jTTNMN0hLSnlaelZHN2h5NkFDYV9CVmkya3RKWnc1UUhoaWs",
-      "headline": "Election Day Hours Away: Kiggans, Luria Make Final Appeals in Virginia Beach",
-      "outlet": "Yahoo",
-      "outlet_domain": "yahoo.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-03T13:36:14.000Z",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmZBREdqYVJjUXhuWjFfXzhCX0gxUUd2aktoV1Y2S0p6dzRtUENaVjJGamNNSmhvRF91M0xyT1ctUHZGblVUV2l3SXR3OFkwMlRjblNteUdoNkhFcVozSXdGaU9jTTNMN0hLSnlaelZHN2h5NkFDYV9CVmkya3RKWnc1UUhoaWs?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMigAFBVV95cUxPYkFpTFBPd1p0ai1kTGhjMnpCanYtN3pDaF9HN0ZMQklWTHJJVV9haXFPUDI1dVUtbW4wMVJ0d1lkcTZGdUJ4azdtRWd1MkFuOGJDV2RUZ0RPTUROckdRNEYzZzQ3X3Z4NTJHSkFGa0tzZGZBdlVpLWRYN2JvRV9NTQ",
-      "headline": "Live results: Elaine Luria faces Jen Kiggans in Virginia’s 2nd District race",
-      "outlet": "AOL.com",
-      "outlet_domain": "aol.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-03T12:15:34.000Z",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYkFpTFBPd1p0ai1kTGhjMnpCanYtN3pDaF9HN0ZMQklWTHJJVV9haXFPUDI1dVUtbW4wMVJ0d1lkcTZGdUJ4azdtRWd1MkFuOGJDV2RUZ0RPTUROckdRNEYzZzQ3X3Z4NTJHSkFGa0tzZGZBdlVpLWRYN2JvRV9NTQ?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMijAFBVV95cUxPaGhPMlZlNUpleS16LXpCMjdlV3gyV1M3ZFpaeHJkMi15SW85alV3ZmpMR2pfamdFcTJ4TjQwSDQ3Q2UtcW8zRnNKanpBWjVBQmVqLW9rNmpLQk1OUm9pSVZmUjMwYzZBQ0JxbTFIVzVQYTM5UVBCQTd6cWlDUDZEYkhnX0ZZc1A3YVdzUQ",
-      "headline": "Is It the Dems’ Big Night? Watch These Eight Races With Early Results.",
-      "outlet": "The New Republic",
-      "outlet_domain": "newrepublic.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-03T11:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGhPMlZlNUpleS16LXpCMjdlV3gyV1M3ZFpaeHJkMi15SW85alV3ZmpMR2pfamdFcTJ4TjQwSDQ3Q2UtcW8zRnNKanpBWjVBQmVqLW9rNmpLQk1OUm9pSVZmUjMwYzZBQ0JxbTFIVzVQYTM5UVBCQTd6cWlDUDZEYkhnX0ZZc1A3YVdzUQ?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMimwFBVV95cUxNMTlmT2NRLWl6N3pmOGJ4bkkxV2ZfWm1nYVFhOXZ0UTJyaHR1SE1rcXR2NWd1ZFZwa09rVXNhNzJ0d3BWOG9NaWxlYTROZUZEZFFRV3JNdmtMZVRuMFRvUzdlalJtdzgxMW9temR4YjVJZTVhNGRFYmkzSmc5SU04Z1lpekZKeG5UYUxRS3d2QzB2d3ZVUDhLQ3NpZw",
-      "headline": "Election Live: Luria and Taylor declare victory, McGuire leads narrowly in the 5th",
-      "outlet": "Cardinal News",
-      "outlet_domain": "cardinalnews.org",
-      "local": false,
-      "official": false,
-      "date": "2026-11-03T09:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMTlmT2NRLWl6N3pmOGJ4bkkxV2ZfWm1nYVFhOXZ0UTJyaHR1SE1rcXR2NWd1ZFZwa09rVXNhNzJ0d3BWOG9NaWxlYTROZUZEZFFRV3JNdmtMZVRuMFRvUzdlalJtdzgxMW9temR4YjVJZTVhNGRFYmkzSmc5SU04Z1lpekZKeG5UYUxRS3d2QzB2d3ZVUDhLQ3NpZw?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMimwFBVV95cUxPQVl5QUFpYW9teXdFNk0yUnZadlg1cHhBMXZmZXlCajlUT0lhNmRPQWtwT3NHRTZYNkVYS1llYXpFVHJxeWR6SFljZnhKU042TnY4Y0NZV3YxVHM4amY3ajRFUjBzaXNQajJrZnVZTHBZQThiX0lnUFpXOEcxMzZVZXpqTTVSQ3JRbXBCOWdWbnFPTEFTSjVEQTQzWQ",
-      "headline": "2026 Virginia US House 2 General Election Forecast",
-      "outlet": "Decision Desk HQ",
-      "outlet_domain": "votes.decisiondeskhq.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-03T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQVl5QUFpYW9teXdFNk0yUnZadlg1cHhBMXZmZXlCajlUT0lhNmRPQWtwT3NHRTZYNkVYS1llYXpFVHJxeWR6SFljZnhKU042TnY4Y0NZV3YxVHM4amY3ajRFUjBzaXNQajJrZnVZTHBZQThiX0lnUFpXOEcxMzZVZXpqTTVSQ3JRbXBCOWdWbnFPTEFTSjVEQTQzWQ?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMisAFBVV95cUxOTVh5X3RIYThGUUNSLTNDNkg2RllMa1N0N29yUUNUYnAyeUU2MUFkSjBhX0dnNVVkWDdXaVMtLU9GUFppTkg3Qlh2UkIwT05ySm9mLW44MXhMaEZnSDlYY2JIcmFiVEVEeG5QcHcyRDZKMlFaTGFIYnZZYWRVcTdVNDZPdTdLRjhPU0hma2huc05OajlHbFcyc0JOcnIyMW5QMXJVNHE4dVg1aUFsWGJTbQ",
-      "headline": "5 states' election results could be early indicator of blue wave",
-      "outlet": "USA Today",
-      "outlet_domain": "usatoday.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-03T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTVh5X3RIYThGUUNSLTNDNkg2RllMa1N0N29yUUNUYnAyeUU2MUFkSjBhX0dnNVVkWDdXaVMtLU9GUFppTkg3Qlh2UkIwT05ySm9mLW44MXhMaEZnSDlYY2JIcmFiVEVEeG5QcHcyRDZKMlFaTGFIYnZZYWRVcTdVNDZPdTdLRjhPU0hma2huc05OajlHbFcyc0JOcnIyMW5QMXJVNHE4dVg1aUFsWGJTbQ?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMilAFBVV95cUxNcDE1WDJYVExwcXQyLWF4cFpPWjZiOERlTGxkVHhCbmVmTm1keEJnTTl3d2FoU25FRFl0U1VuUHk2clhXUVdsNzY1Rzh4ZGVZakJCR3Boa29GbFFEcHI4Ui1ydWNCYVZLR0VoeVNSQlFNdDQ3VWFqWFBvTl9hNkYwZHJUcFJyaW15MG13VWdYeDR3YVFz0gGaAUFVX3lxTE9qU29qb1VqWFpwUW5ubEZIWDlCRk9SMU0xMGVLd2wyNFRkM191VUtKNE15UFdHcWFBRWh1d3l2MGNwOEtHQUdLZFVhZVlWbHpEY0ItXzdIWUc5QkszWG9HaXhPUDY2UVdhNU5haC1DUUZXSTJYNVpmbEV5aGlNUEE4Uk5hRDVybWpfQ2w3Tk1KODlMNTlzSWZCRWc",
-      "headline": "Luria flips Virginia House seat; two races remain uncalled",
-      "outlet": "The Center Square",
-      "outlet_domain": "thecentersquare.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-03T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcDE1WDJYVExwcXQyLWF4cFpPWjZiOERlTGxkVHhCbmVmTm1keEJnTTl3d2FoU25FRFl0U1VuUHk2clhXUVdsNzY1Rzh4ZGVZakJCR3Boa29GbFFEcHI4Ui1ydWNCYVZLR0VoeVNSQlFNdDQ3VWFqWFBvTl9hNkYwZHJUcFJyaW15MG13VWdYeDR3YVFz0gGaAUFVX3lxTE9qU29qb1VqWFpwUW5ubEZIWDlCRk9SMU0xMGVLd2wyNFRkM191VUtKNE15UFdHcWFBRWh1d3l2MGNwOEtHQUdLZFVhZVlWbHpEY0ItXzdIWUc5QkszWG9HaXhPUDY2UVdhNU5haC1DUUZXSTJYNVpmbEV5aGlNUEE4Uk5hRDVybWpfQ2w3Tk1KODlMNTlzSWZCRWc?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiYEFVX3lxTE9rdjRfaXkyOE1EQVBhcTlSeVNVSVFyTC1VYWd1MDJjazJVYzF3dkxaYXZZVkZuUXp4RWh0VFVHS3EzdE80X0N6bmhxeG9VTXlyQnVfS00yU3JMSlZqWk1mWQ",
-      "headline": "Virginia 2026 election results",
-      "outlet": "CNN",
-      "outlet_domain": "cnn.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-03T06:33:40.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rdjRfaXkyOE1EQVBhcTlSeVNVSVFyTC1VYWd1MDJjazJVYzF3dkxaYXZZVkZuUXp4RWh0VFVHS3EzdE80X0N6bmhxeG9VTXlyQnVfS00yU3JMSlZqWk1mWQ?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMijAFBVV95cUxPSjZQT2lFU3NwaS1hLXlDUDg0amFXZFdITXAxQ2pLa1lOSEhISk9YRDdlNE52RVBaVzZhSlVrdHlid0NrVlRHVGlDUkJMSGxkMW1rQ2FTWWRwVDM0NnBvV0d1TjJ6VndpOWxhS1ctTFNycndSUW9CbmhwVFl0dk4wS1FyMEdoblFVRWQ0eg",
-      "headline": "Youngkin, House speaker join Kiggans at VB rally",
-      "outlet": "WAVY",
-      "outlet_domain": "wavy.com",
-      "local": true,
-      "official": false,
-      "date": "2026-11-03T05:01:34.000Z",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSjZQT2lFU3NwaS1hLXlDUDg0amFXZFdITXAxQ2pLa1lOSEhISk9YRDdlNE52RVBaVzZhSlVrdHlid0NrVlRHVGlDUkJMSGxkMW1rQ2FTWWRwVDM0NnBvV0d1TjJ6VndpOWxhS1ctTFNycndSUW9CbmhwVFl0dk4wS1FyMEdoblFVRWQ0eg?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiowJBVV95cUxNdjBjdmc3eFc3TVZERXhrQUM5T21BV1NfcGprMVdJY3JsYV9CWXlRZTg0WmVnc0xRZzhZUlIzSGNLNS1USDZjNkVWazBnTnB1QzJNczJFY2p0YmJHOUFub3kyeTVzSnVZS29zYlE5S0pXaU9Fc3ZOS0ljbnJhMzVrbDl2aFpiX3NYLVJTVkZKRHpWUEJZTTRnSTVWZmJRVkNPTEoyREt0NU5ndmt6ak01ZVhEV2FpN09iUHZ1LUFtenNQTlNHV2dWQWNYUWw1X2JWWUhNbFRVOEtvTklpcUQwUUV5WVZKa0g4b1JjdkR3Zzd1T0FOY050RkhQTDlmTjlJX2thVnVLMzFSNDZoQ0FuaVdNX3ZfRVBMckF0MGVTVVZoeW8",
-      "headline": "Political campaigns spend nearly $20 million on TV ads in Virginia's 2nd Congressional District race",
-      "outlet": "13News Now (WVEC)",
-      "outlet_domain": "13newsnow.com",
-      "local": true,
-      "official": false,
-      "date": "2026-11-03T04:35:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNdjBjdmc3eFc3TVZERXhrQUM5T21BV1NfcGprMVdJY3JsYV9CWXlRZTg0WmVnc0xRZzhZUlIzSGNLNS1USDZjNkVWazBnTnB1QzJNczJFY2p0YmJHOUFub3kyeTVzSnVZS29zYlE5S0pXaU9Fc3ZOS0ljbnJhMzVrbDl2aFpiX3NYLVJTVkZKRHpWUEJZTTRnSTVWZmJRVkNPTEoyREt0NU5ndmt6ak01ZVhEV2FpN09iUHZ1LUFtenNQTlNHV2dWQWNYUWw1X2JWWUhNbFRVOEtvTklpcUQwUUV5WVZKa0g4b1JjdkR3Zzd1T0FOY050RkhQTDlmTjlJX2thVnVLMzFSNDZoQ0FuaVdNX3ZfRVBMckF0MGVTVVZoeW8?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMihAJBVV95cUxNX1N4cGlaNWNVZDhSc2x0ekhRZGtFa29YWURoaENiWlZWdjdLM2lBdDBCSEZURnlmTFNsTS02VjFDWjF2TEdrbV9pRDgxV0FMemRkM09xeFhDalZJdS1iSXZvR1hrbmRSdzFUWlFRTy1VbFN4RVBpQjNlTG9LZzl1QXFjY3hJVzR2RmFLclZvY1BmMmhJQmNhZXFvWklTaGNfNWdIZzlhSUlIdlRNaFF4THNEc2tMbTdUcnJleVpuUVdRbzQ3ZjBmMVJocE5lcWtCeXd5eE9YMWkyR0hrTWVLNXRtaE96MU00V2VnNkpyREpFR1ByVlNIM1lGNVpJTmdFaThPMQ",
-      "headline": "Kiggans, Luria spend final day before Election Day rallying supporters in Virginia Beach",
-      "outlet": "13News Now (WVEC)",
-      "outlet_domain": "13newsnow.com",
-      "local": true,
-      "official": false,
-      "date": "2026-11-03T04:28:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNX1N4cGlaNWNVZDhSc2x0ekhRZGtFa29YWURoaENiWlZWdjdLM2lBdDBCSEZURnlmTFNsTS02VjFDWjF2TEdrbV9pRDgxV0FMemRkM09xeFhDalZJdS1iSXZvR1hrbmRSdzFUWlFRTy1VbFN4RVBpQjNlTG9LZzl1QXFjY3hJVzR2RmFLclZvY1BmMmhJQmNhZXFvWklTaGNfNWdIZzlhSUlIdlRNaFF4THNEc2tMbTdUcnJleVpuUVdRbzQ3ZjBmMVJocE5lcWtCeXd5eE9YMWkyR0hrTWVLNXRtaE96MU00V2VnNkpyREpFR1ByVlNIM1lGNVpJTmdFaThPMQ?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiywFBVV95cUxQcDFEV3ZCM3lqV0QyOTVkRjEyMEZzQUowY1htQzRZZUZXbUdjVnpkNUhHRGNJZ1NBaEZIWDV4SVd6WEliN2JsV3pJelY0WE5MbFZ0VDU1MG54ZTlXdzlUbnNxOXdUOVlXRFJmYURtSEoxSDRtUFFNX2lNZzBzUkRnNEFwZmpyRDJvbXRjcXhFUW9BeTc1QlpPWDh0Q1NRZl9wMlpEelRfT0E4eTFCZ3R0UXhULTdMelZWdDViZ0N6ZkMyZUxRakFjU21sMNIB0AFBVV95cUxNMWpGWmZ1b0xYVFJ2Z2J5NkZiT1ZkLXdxa0ZhVXE1ZDlNOFZLUlhTdklrcFJvekF1NU02Q3ZoSVVpbEpsTHk3bFNGTmpIMDJfTFN6Yl9raWN6SHRNWnNRSW01eFNpaWs4Z1hCSEVFcnZhSUV2YU5ad0xJYmpscFJqX0I5SjMwVmtYZnZDVjdvejJLdDJKR3FoQ3BLeWFhemxuSFZ0SUUyMG1nRHpyaTVQaTQxSVVyLXNZbDB3YXctZDA1QUJnRXN3U1VUWmlxVXNG",
-      "headline": "Jen Kiggans joined by former Gov. Youngkin and House Speaker Mike Johnson at rally",
-      "outlet": "WAVY",
-      "outlet_domain": "wavy.com",
-      "local": true,
-      "official": false,
-      "date": "2026-11-03T04:26:51.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcDFEV3ZCM3lqV0QyOTVkRjEyMEZzQUowY1htQzRZZUZXbUdjVnpkNUhHRGNJZ1NBaEZIWDV4SVd6WEliN2JsV3pJelY0WE5MbFZ0VDU1MG54ZTlXdzlUbnNxOXdUOVlXRFJmYURtSEoxSDRtUFFNX2lNZzBzUkRnNEFwZmpyRDJvbXRjcXhFUW9BeTc1QlpPWDh0Q1NRZl9wMlpEelRfT0E4eTFCZ3R0UXhULTdMelZWdDViZ0N6ZkMyZUxRakFjU21sMNIB0AFBVV95cUxNMWpGWmZ1b0xYVFJ2Z2J5NkZiT1ZkLXdxa0ZhVXE1ZDlNOFZLUlhTdklrcFJvekF1NU02Q3ZoSVVpbEpsTHk3bFNGTmpIMDJfTFN6Yl9raWN6SHRNWnNRSW01eFNpaWs4Z1hCSEVFcnZhSUV2YU5ad0xJYmpscFJqX0I5SjMwVmtYZnZDVjdvejJLdDJKR3FoQ3BLeWFhemxuSFZ0SUUyMG1nRHpyaTVQaTQxSVVyLXNZbDB3YXctZDA1QUJnRXN3U1VUWmlxVXNG?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMirwFBVV95cUxONTktdXlBOFRKNUpuQ1YxblJKVFFDREUtNkVhdUdXOS1SVFZPLU5pb1huYVF6VmE0X0pJWk5IZWN0cklzU0xlYXdxU3FYVEd1ZlJhcjlWc3VuSDVUbnpHVUJsMllvY2lHNnZHU2VCbG9kbE01SVV5SDBzcUh1RFpNMzVaWEJHclExQWVIcFdaQkkyeC1maHNFeUdTSEhmbjJFR2YxTHV6VUJhMDBfNFVr",
-      "headline": "Speaker Mike Johnson joins Kiggans for Election Eve rally in Virginia Beach",
-      "outlet": "WTKR (News 3)",
-      "outlet_domain": "wtkr.com",
-      "local": true,
-      "official": false,
-      "date": "2026-11-03T03:31:58.000Z",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTktdXlBOFRKNUpuQ1YxblJKVFFDREUtNkVhdUdXOS1SVFZPLU5pb1huYVF6VmE0X0pJWk5IZWN0cklzU0xlYXdxU3FYVEd1ZlJhcjlWc3VuSDVUbnpHVUJsMllvY2lHNnZHU2VCbG9kbE01SVV5SDBzcUh1RFpNMzVaWEJHclExQWVIcFdaQkkyeC1maHNFeUdTSEhmbjJFR2YxTHV6VUJhMDBfNFVr?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiiwFBVV95cUxPYngwaV9ldkNMZk1TZVB1d2VLQkRqeWNvck9FRDZsT3FlLXh2STkwR1RycDl1RjlhcDZMT2hXa0tVX1A2SFJPV2I5YmFtSkJtanNXVXMtMVdjSk53MUNmbnQ2Y2ZSUkhVWHdCc0hHUjlMckc1WXYxMnd0QjZrSVJHeEZuY2FVX1o5RmhV",
-      "headline": "Speaker Mike Johnson joins Kiggans for Election Eve rally in Virginia Beach",
-      "outlet": "Yahoo",
-      "outlet_domain": "yahoo.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-03T03:27:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYngwaV9ldkNMZk1TZVB1d2VLQkRqeWNvck9FRDZsT3FlLXh2STkwR1RycDl1RjlhcDZMT2hXa0tVX1A2SFJPV2I5YmFtSkJtanNXVXMtMVdjSk53MUNmbnQ2Y2ZSUkhVWHdCc0hHUjlMckc1WXYxMnd0QjZrSVJHeEZuY2FVX1o5RmhV?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMie0FVX3lxTFB0bWZvQkN5eXRjNzNDMktKamkyRDBOWmgyRDZITW52RFFYUGl3bGN2OUozS29HVkFwYXBUaF9Jc3YweG5BYVRhR3BMS0o0dUxiVmZRaThLQmFUaTY0d3Z0UUo4b0FidkFRZDlMcWJMTVRELVY3RXJwbkU5Zw",
-      "headline": "DEMS OUTLOOK/LURIA-JEFFRIES",
-      "outlet": "Buffalo News",
-      "outlet_domain": "buffalonews.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-02T19:04:52.000Z",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0bWZvQkN5eXRjNzNDMktKamkyRDBOWmgyRDZITW52RFFYUGl3bGN2OUozS29HVkFwYXBUaF9Jc3YweG5BYVRhR3BMS0o0dUxiVmZRaThLQmFUaTY0d3Z0UUo4b0FidkFRZDlMcWJMTVRELVY3RXJwbkU5Zw?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMijwFBVV95cUxOdEw2MGVVcm91S3MxYjcxWEF0Nl9zcVFRSWE2eXNKdVdXZjg5RDJqUmV2T3otUnhWRzBOY2oxUnI3VmtTQVlxN005eUtNZ0lxQmE0Zk5WNUgxWkhvb2FwTDN2SkVyRnhMeWFQdkVOcEVtYXN1dVBnajlCR3E3aUVEa2ZYbWhBTlAyaEh1VF9mSdIBlAFBVV95cUxQMzI3MmZ2eFQ1WTRpUllNcTUxcGpfYjlaTDZmZmg2RUxyVllDV0RoUjlzbjZHOEhfa2ZfclVEX1oyeHdJY04xY2NwdEs5bUxITmdfbi1ndUpGeXZBRkFGMGVkMVJDV2dBTVo0TGZKcmdsR2RYODJmUjVjdmpUaVlTVGRHUlFqbUlkRWhzcTQ2OTRfaENx",
-      "headline": "Virginia live results: 2026 House elections",
-      "outlet": "The Hill",
-      "outlet_domain": "thehill.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-02T17:24:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdEw2MGVVcm91S3MxYjcxWEF0Nl9zcVFRSWE2eXNKdVdXZjg5RDJqUmV2T3otUnhWRzBOY2oxUnI3VmtTQVlxN005eUtNZ0lxQmE0Zk5WNUgxWkhvb2FwTDN2SkVyRnhMeWFQdkVOcEVtYXN1dVBnajlCR3E3aUVEa2ZYbWhBTlAyaEh1VF9mSdIBlAFBVV95cUxQMzI3MmZ2eFQ1WTRpUllNcTUxcGpfYjlaTDZmZmg2RUxyVllDV0RoUjlzbjZHOEhfa2ZfclVEX1oyeHdJY04xY2NwdEs5bUxITmdfbi1ndUpGeXZBRkFGMGVkMVJDV2dBTVo0TGZKcmdsR2RYODJmUjVjdmpUaVlTVGRHUlFqbUlkRWhzcTQ2OTRfaENx?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMilgFBVV95cUxNRHBwUnY3cy0zQVBSdVpHSnNUSzNhMS1adlZlOTFkeExnY3Q5WXdGZ1dUUVNycDE4UlBlTTJuUTMyS3RRUnN5TUc1dXpDbzVlb0d6VE85YWg4TUFyOUNqRE5iOThRTk84WUhDd3BNbVlhNmFYN1RRQmVVVGVpUEdOLVhRVWRaTE5jWlRiOHlKRFF0d2ZPblE",
-      "headline": "Virginia's 2nd Congressional District heats up in final hours before Election Day",
-      "outlet": "Yahoo",
-      "outlet_domain": "yahoo.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-02T15:57:40.000Z",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRHBwUnY3cy0zQVBSdVpHSnNUSzNhMS1adlZlOTFkeExnY3Q5WXdGZ1dUUVNycDE4UlBlTTJuUTMyS3RRUnN5TUc1dXpDbzVlb0d6VE85YWg4TUFyOUNqRE5iOThRTk84WUhDd3BNbVlhNmFYN1RRQmVVVGVpUEdOLVhRVWRaTE5jWlRiOHlKRFF0d2ZPblE?oc=5",
-      "candidates": [
         "luria"
       ],
       "tags": []
