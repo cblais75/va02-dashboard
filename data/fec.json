@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-17T19:13:28.881Z",
+  "updated_at": "2026-12-04T19:12:38.281Z",
   "cycle": 2026,
   "source": "Federal Election Commission, OpenFEC API (api.open.fec.gov)",
   "source_url": "https://www.fec.gov/data/elections/house/VA/02/2026/",
@@ -15,19 +15,19 @@
         "name": "KIGGANS FOR CONGRESS"
       },
       "totals": {
-        "raised": 7589812.06,
-        "spent": 6342881.09,
-        "cash_on_hand": 1292408.37,
-        "through": "2026-10-14",
+        "raised": 8130028.45,
+        "spent": 8106905.52,
+        "cash_on_hand": 68600.33,
+        "through": "2026-11-23",
         "basis": "FEC processed totals"
       },
       "latest_report": {
-        "type": "12G",
-        "name": "Pre-General",
-        "coverage_start": "2026-10-01",
-        "coverage_end": "2026-10-14",
-        "filed": "2026-10-22",
-        "url": "https://docquery.fec.gov/cgi-bin/forms/C00776120/2036496/"
+        "type": "30G",
+        "name": "Post-General",
+        "coverage_start": "2026-10-15",
+        "coverage_end": "2026-11-23",
+        "filed": "2026-12-03",
+        "url": "https://docquery.fec.gov/cgi-bin/forms/C00776120/2056601/"
       },
       "fec_url": "https://www.fec.gov/data/candidate/H2VA02064/?cycle=2026"
     },
@@ -42,19 +42,19 @@
         "name": "ELAINE LURIA FOR CONGRESS"
       },
       "totals": {
-        "raised": 8044063.94,
-        "spent": 7565201.72,
-        "cash_on_hand": 478862.22,
-        "through": "2026-10-14",
+        "raised": 9035091.77,
+        "spent": 8898529.79,
+        "cash_on_hand": 136561.98,
+        "through": "2026-11-23",
         "basis": "FEC processed totals"
       },
       "latest_report": {
-        "type": "12G",
-        "name": "Pre-General",
-        "coverage_start": "2026-10-01",
-        "coverage_end": "2026-10-14",
-        "filed": "2026-10-22",
-        "url": "https://docquery.fec.gov/cgi-bin/forms/C00926303/2036798/"
+        "type": "30G",
+        "name": "Post-General",
+        "coverage_start": "2026-10-15",
+        "coverage_end": "2026-11-23",
+        "filed": "2026-12-03",
+        "url": "https://docquery.fec.gov/cgi-bin/forms/C00926303/2057629/"
       },
       "fec_url": "https://www.fec.gov/data/candidate/H6VA02198/?cycle=2026"
     }
