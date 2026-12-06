@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:43:56.932Z",
+  "updated_at": "2026-12-06T20:45:37.971Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -19,6 +19,48 @@
     "kiggans.house.gov"
   ],
   "items": [
+    {
+      "id": "CBMikwFBVV95cUxQUFdJVkkyZGRjemplRG1STXFiZmhLbmJUN1BWSE80OENTMzlPT2U3WnZiV1lQbG5ZTmZ3a2VyQS03NENXUnVYUGJkYWlWV3BmcDExWGR1Q3haMlZUMGtWX0xwX1FVXzc1Y0NHOUNqb2FJaDQwa2o1MGMyanMxU3pKY0RmeFRLQk5qRlQyWUozMlp1amc",
+      "headline": "Jen Kiggans – U.S. Congress – PACs",
+      "outlet": "OpenSecrets",
+      "outlet_domain": "opensecrets.org",
+      "local": false,
+      "official": false,
+      "date": "2026-12-05T22:36:57.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUFdJVkkyZGRjemplRG1STXFiZmhLbmJUN1BWSE80OENTMzlPT2U3WnZiV1lQbG5ZTmZ3a2VyQS03NENXUnVYUGJkYWlWV3BmcDExWGR1Q3haMlZUMGtWX0xwX1FVXzc1Y0NHOUNqb2FJaDQwa2o1MGMyanMxU3pKY0RmeFRLQk5qRlQyWUozMlp1amc?oc=5",
+      "candidates": [
+        "kiggans"
+      ],
+      "tags": []
+    },
+    {
+      "id": "CBMipAFBVV95cUxQYlBFLS0xbDREbFBxajFDYzJGOHBVa1pLVHRCN05UcDVFQU1LMnVJR3JTQ3AzeDlqQ3AtRVlMZnJZZDNYQjdFQTRqQ3lrUy1CSDFscEpUMnBxUE50NEVGbmRYd0lDeTI4TmtpVzBqSDMyUEtkemhjWncwU2d4MU9QZWdySmNJbXptN0VENl9WOU40bDVSRVZ3dUVrWU5HQy1VM1Q5WQ",
+      "headline": "Jen Kiggans – U.S. Congress – Individual Donors & Demographics",
+      "outlet": "OpenSecrets",
+      "outlet_domain": "opensecrets.org",
+      "local": false,
+      "official": false,
+      "date": "2026-12-05T15:13:07.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYlBFLS0xbDREbFBxajFDYzJGOHBVa1pLVHRCN05UcDVFQU1LMnVJR3JTQ3AzeDlqQ3AtRVlMZnJZZDNYQjdFQTRqQ3lrUy1CSDFscEpUMnBxUE50NEVGbmRYd0lDeTI4TmtpVzBqSDMyUEtkemhjWncwU2d4MU9QZWdySmNJbXptN0VENl9WOU40bDVSRVZ3dUVrWU5HQy1VM1Q5WQ?oc=5",
+      "candidates": [
+        "kiggans"
+      ],
+      "tags": []
+    },
+    {
+      "id": "CBMivwFBVV95cUxPVm93TjBJX1RPdjZxTk4yTWNKUEphM0Q3QWhaU1FocFQ1am1Cbk1GQ052YVR3X0RMWW9FX25NemZOSFY5WS1lREZiRm5rS3BsbHdrSEFZNnY4dTI3VXdWMUtBcHFqRjNuZFZJb1k4X0VfZWR6MjFBeTE3Q3UwLVNMcWQ2S1JoUHhSMTJKa29jS0NkN3pIT3RnNjg1TVJ2YzJ3S3NLZUFYQUcxRlU1QUl5SVFFVHNXdHByMW5MYWVvMA",
+      "headline": "Kiggans’ bipartisan bill ramps up oversight of modernization program for Navy’s shipyards",
+      "outlet": "Ripon Advance",
+      "outlet_domain": "riponadvance.com",
+      "local": false,
+      "official": false,
+      "date": "2026-12-04T09:35:08.000Z",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVm93TjBJX1RPdjZxTk4yTWNKUEphM0Q3QWhaU1FocFQ1am1Cbk1GQ052YVR3X0RMWW9FX25NemZOSFY5WS1lREZiRm5rS3BsbHdrSEFZNnY4dTI3VXdWMUtBcHFqRjNuZFZJb1k4X0VfZWR6MjFBeTE3Q3UwLVNMcWQ2S1JoUHhSMTJKa29jS0NkN3pIT3RnNjg1TVJ2YzJ3S3NLZUFYQUcxRlU1QUl5SVFFVHNXdHByMW5MYWVvMA?oc=5",
+      "candidates": [
+        "kiggans"
+      ],
+      "tags": []
+    },
     {
       "id": "CBMijwFBVV95cUxQT3pUNGcyLTBlbVN2MzZlWXhVY3ZnTFlFN29zYmVSMTk1ODlmTTV2QUJ2YTNsWGNLVE12QnZianJObHozNVNkQVd0ZVNWR0tsdk1IN1dIQnlDcGtGT1k3Y09zQXJidHp3RFFETjNPT0RxNzhTLTBBNGF4cGdTdElvU1d4MnFJM21BWGlWb3JWdw",
       "headline": "Elaine Luria (D), Virginia’s 2nd District",
@@ -100,6 +142,21 @@
       "date": "2026-11-25T14:06:00.000Z",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdEY1eHR4MEh4SUxwc3ZobTdfZWhBTzlxOHNFS2VrRF9ESTFvVUhsVWc5S2xpdEwzUWJxcHlCajZpbUZiNjlHNXY1Z2dya2piRDh2U2QxV0FPcll3YzZHc1A0OVY2clZRS2tnS2c0Mk9yUEhIbE44YlJQdFpJbzdVYnFRVC1TVHJQZm4wLVpsZVV3Qml3NldOUjE3WE8wa0ZjUnJRQWk3Tk1sRWpDVHNqOFM4SEpWbVZFWEE?oc=5",
       "candidates": [
+        "luria"
+      ],
+      "tags": []
+    },
+    {
+      "id": "CBMi8gFBVV95cUxNVEQ0aTRsbmZpbXdJbzNzUGZIM0tuTVFPU2pUOVgyTnN4WTdqU1RrOWFQNEt6eUZxYWdrbkJLMHU0eWNoLWxLN0Z6V1J6c04wdjRGcHhqWF9fSHlBZUxndU40MnQ0OVhvd0RSSHNKYTZTRThUbXRwUDZtTHFjZDJKZGgyUklFRldLU3JhdXpzOWo2bWc4aWlRRkJQcjNRaDJlRGFtTzVaSWIxdXdvc3RWYzF0dVdTcFpzbzZZZWNMeFY0VXhRcUpHdFVyTmtEUktsdVFPcFQzNkdlV0ZXLWNobUFyLVVlcG9lSHB4TEExdWVOdw",
+      "headline": "Elaine Luria wins rematch against Jen Kiggans, reclaiming Virginia congressional seat",
+      "outlet": "WBOC TV",
+      "outlet_domain": "wboc.com",
+      "local": false,
+      "official": false,
+      "date": "2026-11-25T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVEQ0aTRsbmZpbXdJbzNzUGZIM0tuTVFPU2pUOVgyTnN4WTdqU1RrOWFQNEt6eUZxYWdrbkJLMHU0eWNoLWxLN0Z6V1J6c04wdjRGcHhqWF9fSHlBZUxndU40MnQ0OVhvd0RSSHNKYTZTRThUbXRwUDZtTHFjZDJKZGgyUklFRldLU3JhdXpzOWo2bWc4aWlRRkJQcjNRaDJlRGFtTzVaSWIxdXdvc3RWYzF0dVdTcFpzbzZZZWNMeFY0VXhRcUpHdFVyTmtEUktsdVFPcFQzNkdlV0ZXLWNobUFyLVVlcG9lSHB4TEExdWVOdw?oc=5",
+      "candidates": [
+        "kiggans",
         "luria"
       ],
       "tags": []
@@ -357,121 +414,6 @@
       "official": false,
       "date": "2026-11-08T02:13:39.000Z",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12UHNMRWhBMHRvSGxyOEYwNzhweGtENzRsWEt5MzNUY1JBeF9LRjBxc2VqQi1rajdxc3MtQm96NEJnY2ZmOGwzanh6NGtIel94b1ozSlB2NkptSUozWGstUExkU2RMNlU?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMitAFBVV95cUxOYzFvZERlckRXZk9mUU00ZWVHVHc3Um80eDY0bnhsdG4ydzZDdk9JZjFvSWRDUTcySVRpZnVlRVF4S2Q1eFk0RUwzaHNObklocWVOSWZNTU9CNzFEUFJZM3hHMTQ4TWM4Wm40SUNsU1dNNkNXVGQxT1NSUnNiT3pJbHJfeWVkTEstT0I1bGpPVmZCUERsODhabDhFd3YtX0JkX2hIdmE5WnoycF90MldOQjg0ZWg",
-      "headline": "Democrats win two of three battleground House seats in Virginia",
-      "outlet": "The Washington Post",
-      "outlet_domain": "washingtonpost.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-06T05:07:39.000Z",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzFvZERlckRXZk9mUU00ZWVHVHc3Um80eDY0bnhsdG4ydzZDdk9JZjFvSWRDUTcySVRpZnVlRVF4S2Q1eFk0RUwzaHNObklocWVOSWZNTU9CNzFEUFJZM3hHMTQ4TWM4Wm40SUNsU1dNNkNXVGQxT1NSUnNiT3pJbHJfeWVkTEstT0I1bGpPVmZCUERsODhabDhFd3YtX0JkX2hIdmE5WnoycF90MldOQjg0ZWg?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiugFBVV95cUxQV2YzaDdyRW1VRGJmb3ljVG9MUmFGSTdiT0dHTnJ4aURlaUw2YnI1cGJhajJjM0FQMlE4aXlxRHdIUlVXdHR1dFZCMHY5d3hObU9BdldodDRPZ3lwdkx3OW9nZ01DcEJDSXU3akdaRzFDekxxVnYta3kzaHJxTjRQUGN4OVVRR3l1RXFaZFBVN1RQcWtNWWQ5WHFzRmd1QjhyLUpYdUZjTDZncUhRRHpWWkRWdUVJSERLcHc",
-      "headline": "Elaine Luria looks ahead to return to Congress after winning Virginia’s 2nd District",
-      "outlet": "WTKR (News 3)",
-      "outlet_domain": "wtkr.com",
-      "local": true,
-      "official": false,
-      "date": "2026-11-06T02:27:43.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV2YzaDdyRW1VRGJmb3ljVG9MUmFGSTdiT0dHTnJ4aURlaUw2YnI1cGJhajJjM0FQMlE4aXlxRHdIUlVXdHR1dFZCMHY5d3hObU9BdldodDRPZ3lwdkx3OW9nZ01DcEJDSXU3akdaRzFDekxxVnYta3kzaHJxTjRQUGN4OVVRR3l1RXFaZFBVN1RQcWtNWWQ5WHFzRmd1QjhyLUpYdUZjTDZncUhRRHpWWkRWdUVJSERLcHc?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMingFBVV95cUxNd1c5VGxmRDFhd0NLOXIxd0ZZRXZmTXhPakRHSFJIWUhWUFoxZXpWbjMzTFVFZ3RqUXdzRFVhbWV2dW1NQUN3T1BCYTNWOHNub2tFdWNaU2F0UW1zYmpfdTBsUGVsMDI4N1ZCRnQwM0UybmVvOGkzb2xiWlkwZDIzZFFTdXJBYm42ZWpuZHV6WkxTdTBIMXVqcWJBaHlPUQ",
-      "headline": "Elaine Luria prepares for return to Congress, outlines priorities after defeating Jen Kiggans",
-      "outlet": "Yahoo",
-      "outlet_domain": "yahoo.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-05T23:30:25.000Z",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd1c5VGxmRDFhd0NLOXIxd0ZZRXZmTXhPakRHSFJIWUhWUFoxZXpWbjMzTFVFZ3RqUXdzRFVhbWV2dW1NQUN3T1BCYTNWOHNub2tFdWNaU2F0UW1zYmpfdTBsUGVsMDI4N1ZCRnQwM0UybmVvOGkzb2xiWlkwZDIzZFFTdXJBYm42ZWpuZHV6WkxTdTBIMXVqcWJBaHlPUQ?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMimwJBVV95cUxONE1xSkFIemwyTmtPSVdSUGZDcUFqbTYzeG5KUWhFTU9aYzBlc0t3Z0hRb2cwMXFGWmZveEViblZPcXVEM1BLWjExbFoxTGRmXzNvVC1JRldXelB2U1c4MkJJTHozYkZGS1FxMlpsNmlqaWNxTm96cldRX0FWc2hCcVhBS1BCQ0MxY0Y0bDcyNEVWeWkxTVV4ZFJkY2R6OGIxdGtWb0I0bmpYZldUZXhRR1FuSUlQYTZWTmJLMVhveVphS2xyTk13QzdCQ2JLMUV1Nm9rbGhIX0Y4NHRtZ3F3MXhlZUM2Vmx4LWR4MWhTUG5WYjRSbTFHTHZKbGRIYWNCS2hQR1hRME5TcXRBOFNyS1pNc3hRdFZ0WTJr",
-      "headline": "Elaine Luria prepares for return to Congress, outlines priorities after defeating Jen Kiggans",
-      "outlet": "13News Now (WVEC)",
-      "outlet_domain": "13newsnow.com",
-      "local": true,
-      "official": false,
-      "date": "2026-11-05T23:30:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONE1xSkFIemwyTmtPSVdSUGZDcUFqbTYzeG5KUWhFTU9aYzBlc0t3Z0hRb2cwMXFGWmZveEViblZPcXVEM1BLWjExbFoxTGRmXzNvVC1JRldXelB2U1c4MkJJTHozYkZGS1FxMlpsNmlqaWNxTm96cldRX0FWc2hCcVhBS1BCQ0MxY0Y0bDcyNEVWeWkxTVV4ZFJkY2R6OGIxdGtWb0I0bmpYZldUZXhRR1FuSUlQYTZWTmJLMVhveVphS2xyTk13QzdCQ2JLMUV1Nm9rbGhIX0Y4NHRtZ3F3MXhlZUM2Vmx4LWR4MWhTUG5WYjRSbTFHTHZKbGRIYWNCS2hQR1hRME5TcXRBOFNyS1pNc3hRdFZ0WTJr?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMipgFBVV95cUxOWEppR0x5LVlsdzBHVmVhMU9ySDBHdVM3bFh1Z2hRVDhGODFMbnZKYUVwR2RRREtTbHQzcGdmTExJbkJBbU5wbW8wbEFoR1ptWVVBWUFwZ2ctOGd5NUJMWmN4YW9EeUVHM3FoUHFDMXR2eVlQMGZueFN6QUdBS1VHQ3VRV1RCTl9WTHhFdV9obEpIb3d0aEx5WHFWVi1sQ2QzelFfZU5n0gGrAUFVX3lxTE1QaTFaUHY1cHRLREJXaE9wMnRJNHpoenZPUXU3R1dENTlQM2t5bTNLVVpzNlZSczkwZkNnUUdoUG5EQ1J3U0FWN09rS05ZRjRjOWw0Q0JpMnVndmQzVDVzQnhzU1V2RUN6Y2hDbFktMkcxUzNXLTRweWJ3NkptczJLTFdNNDh4MHpyeFVUOE5WTWhsT2M3RTI5TWVRWlkyM1Q1N0JRVWtkZ0F4aw",
-      "headline": "Luria discusses priorities in preparation for reentry to Congress",
-      "outlet": "WAVY",
-      "outlet_domain": "wavy.com",
-      "local": true,
-      "official": false,
-      "date": "2026-11-05T23:24:25.000Z",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEppR0x5LVlsdzBHVmVhMU9ySDBHdVM3bFh1Z2hRVDhGODFMbnZKYUVwR2RRREtTbHQzcGdmTExJbkJBbU5wbW8wbEFoR1ptWVVBWUFwZ2ctOGd5NUJMWmN4YW9EeUVHM3FoUHFDMXR2eVlQMGZueFN6QUdBS1VHQ3VRV1RCTl9WTHhFdV9obEpIb3d0aEx5WHFWVi1sQ2QzelFfZU5n0gGrAUFVX3lxTE1QaTFaUHY1cHRLREJXaE9wMnRJNHpoenZPUXU3R1dENTlQM2t5bTNLVVpzNlZSczkwZkNnUUdoUG5EQ1J3U0FWN09rS05ZRjRjOWw0Q0JpMnVndmQzVDVzQnhzU1V2RUN6Y2hDbFktMkcxUzNXLTRweWJ3NkptczJLTFdNNDh4MHpyeFVUOE5WTWhsT2M3RTI5TWVRWlkyM1Q1N0JRVWtkZ0F4aw?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMi7wFBVV95cUxNUllOdjdmbldDMC1vYm5FX29BTG81R3VfVnF3ZzFsZ09jRXJ5ZTZVM19yd1l3WDl2SGhvYVlVWGxvbTFRMUdfU2VwMWVUVldMMlJyVjQxTVowaV9ZbGdBeHN1QXhWUVFpMGxqR09pdTM1M3BmVFR1UDRteElXUXFEbXg1ZnM1TEVGVmdOSXk2U1hmRWFwTU11V2d2OXJINnJ4Vi1xdnBKeXZTcWZ0VjhHT3FlVEVHMXVkbVNOT05Yblp6LXlER1dxWWFMTE15TUpJZExseFhRRlI1V2Iya1NiMHpZaHNXWVp3NDZxcWdtSQ",
-      "headline": "Elaine Luria shares her plans ahead of her return to Congress",
-      "outlet": "13News Now (WVEC)",
-      "outlet_domain": "13newsnow.com",
-      "local": true,
-      "official": false,
-      "date": "2026-11-05T23:11:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUllOdjdmbldDMC1vYm5FX29BTG81R3VfVnF3ZzFsZ09jRXJ5ZTZVM19yd1l3WDl2SGhvYVlVWGxvbTFRMUdfU2VwMWVUVldMMlJyVjQxTVowaV9ZbGdBeHN1QXhWUVFpMGxqR09pdTM1M3BmVFR1UDRteElXUXFEbXg1ZnM1TEVGVmdOSXk2U1hmRWFwTU11V2d2OXJINnJ4Vi1xdnBKeXZTcWZ0VjhHT3FlVEVHMXVkbVNOT05Yblp6LXlER1dxWWFMTE15TUpJZExseFhRRlI1V2Iya1NiMHpZaHNXWVp3NDZxcWdtSQ?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMivAFBVV95cUxNckxtSVBZV0FkSkdqRGVONm9pTkRmWFBxVHpOZTlxY2lhdUpSOURFYUVhRFB5c1FqeHJYM3ZlMmNOcnVrNTV3M1d6V1JWZVNNbVY4a1gxNkNOQ3hQNnVPR3J3MmRrdmdiNThLak1SYmlGVXZSbVpWRzZnTUlIUUZTVGpYd2RZVTQzV21OU2luZHplNE8yX0JQckNNZWFySnRzWGlISEpyMVV0bHFjeTdTU09FZjhmcnJUOWZscg",
-      "headline": "Impeaching Trump is 'not our priority,' says Democratic rep-elect",
-      "outlet": "NBC News",
-      "outlet_domain": "nbcnews.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-05T22:46:15.000Z",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNckxtSVBZV0FkSkdqRGVONm9pTkRmWFBxVHpOZTlxY2lhdUpSOURFYUVhRFB5c1FqeHJYM3ZlMmNOcnVrNTV3M1d6V1JWZVNNbVY4a1gxNkNOQ3hQNnVPR3J3MmRrdmdiNThLak1SYmlGVXZSbVpWRzZnTUlIUUZTVGpYd2RZVTQzV21OU2luZHplNE8yX0JQckNNZWFySnRzWGlISEpyMVV0bHFjeTdTU09FZjhmcnJUOWZscg?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiggJBVV95cUxPY1B1MGRkMHhoTmo2SFhjQVhlQmN4OXZwNlNtVHNKdEdFYmFQY2hUeld6VkMxMnhZbUNNRFk2UUtBcG44QlM1UVFqX2FFQjNWQ0xYV2h5eWl4MG1DRXQ4NFpwaFZ1eWdzbGp2RWNHWkVzOGFITF9BYXhzZHpuelFmYV9HNW5YRG5FbUw4RmRMZVBsa1l3LS1JM3MzbU11T09GQ1YwdWMyWkU1VDRKTFVMdERIbnlEWk1adDZzbmRjTEE1NnM2T2lJUEJ4QUN3a2RBOU5laTRRdUl1UEJGdTJ1WWZLT3l4T2ppQkxmcmUycG44VWcwMEd1U0NXeE1ob1hCRFE",
-      "headline": "Full interview: Congresswoman-elect Elaine Luria will head back to the House",
-      "outlet": "13News Now (WVEC)",
-      "outlet_domain": "13newsnow.com",
-      "local": true,
-      "official": false,
-      "date": "2026-11-05T22:41:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPY1B1MGRkMHhoTmo2SFhjQVhlQmN4OXZwNlNtVHNKdEdFYmFQY2hUeld6VkMxMnhZbUNNRFk2UUtBcG44QlM1UVFqX2FFQjNWQ0xYV2h5eWl4MG1DRXQ4NFpwaFZ1eWdzbGp2RWNHWkVzOGFITF9BYXhzZHpuelFmYV9HNW5YRG5FbUw4RmRMZVBsa1l3LS1JM3MzbU11T09GQ1YwdWMyWkU1VDRKTFVMdERIbnlEWk1adDZzbmRjTEE1NnM2T2lJUEJ4QUN3a2RBOU5laTRRdUl1UEJGdTJ1WWZLT3l4T2ppQkxmcmUycG44VWcwMEd1U0NXeE1ob1hCRFE?oc=5",
       "candidates": [
         "luria"
       ],
