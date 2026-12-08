@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:45:37.971Z",
+  "updated_at": "2026-12-08T02:23:09.124Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -364,6 +364,20 @@
       "tags": []
     },
     {
+      "id": "CBMiggJBVV95cUxPY1B1MGRkMHhoTmo2SFhjQVhlQmN4OXZwNlNtVHNKdEdFYmFQY2hUeld6VkMxMnhZbUNNRFk2UUtBcG44QlM1UVFqX2FFQjNWQ0xYV2h5eWl4MG1DRXQ4NFpwaFZ1eWdzbGp2RWNHWkVzOGFITF9BYXhzZHpuelFmYV9HNW5YRG5FbUw4RmRMZVBsa1l3LS1JM3MzbU11T09GQ1YwdWMyWkU1VDRKTFVMdERIbnlEWk1adDZzbmRjTEE1NnM2T2lJUEJ4QUN3a2RBOU5laTRRdUl1UEJGdTJ1WWZLT3l4T2ppQkxmcmUycG44VWcwMEd1U0NXeE1ob1hCRFE",
+      "headline": "Full interview: Congresswoman-elect Elaine Luria will head back to the House",
+      "outlet": "13News Now (WVEC)",
+      "outlet_domain": "13newsnow.com",
+      "local": true,
+      "official": false,
+      "date": "2026-11-10T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPY1B1MGRkMHhoTmo2SFhjQVhlQmN4OXZwNlNtVHNKdEdFYmFQY2hUeld6VkMxMnhZbUNNRFk2UUtBcG44QlM1UVFqX2FFQjNWQ0xYV2h5eWl4MG1DRXQ4NFpwaFZ1eWdzbGp2RWNHWkVzOGFITF9BYXhzZHpuelFmYV9HNW5YRG5FbUw4RmRMZVBsa1l3LS1JM3MzbU11T09GQ1YwdWMyWkU1VDRKTFVMdERIbnlEWk1adDZzbmRjTEE1NnM2T2lJUEJ4QUN3a2RBOU5laTRRdUl1UEJGdTJ1WWZLT3l4T2ppQkxmcmUycG44VWcwMEd1U0NXeE1ob1hCRFE?oc=5",
+      "candidates": [
+        "luria"
+      ],
+      "tags": []
+    },
+    {
       "id": "CBMizgFBVV95cUxPNlByUHExZDQ4U1FHeXV1bTktajRMTXhOMV9Ec3NYQ294c2hiQXN1dHZ3alAyUXJoLVJVTmstM0RiLVBTX0JhdWxJVlVsZmZUQ0liOV9wT005clliSDlzS0Q0T2JyZlE4LTRpOFJxN3RTcS1OQUU0QW5LMkRpZERael9HbGtxeUxMS1dmME9SUEJPMlhyM1dGMnFvLXNuVG5SRVpsemx3MVlLVHRJN24tNDVMdVlEdzMzVVp0UTZ2TWFBcHA0NGJtSm9taHVWUQ",
       "headline": "How Cline won: He lost support in most cities but grew support in rural areas of the Shenandoah Valley",
       "outlet": "Cardinal News",
@@ -400,20 +414,6 @@
       "official": false,
       "date": "2026-11-08T16:11:09.000Z",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOGNfblRRT0xtMkpQajcycldCVkVCUXExaXVvR0ZYNzBMMU1Wc0cyM2NSaWhOc0F0OVJURVdiWTRUUk1ldXJ1SnJRblNPOWxwYnA0UFdQRUxBbFVnVUJVUVhSU3RYNXo3a3NsTnk0TEVFM1lNb3Y2a3dlMGZxWVNNbUpJaWJ4d0I1dmZXdm1rQnlTMTRhVUxIR2lVNkQ0RGhwLTc0WFdFREdDc05i?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMiZ0FVX3lxTE12UHNMRWhBMHRvSGxyOEYwNzhweGtENzRsWEt5MzNUY1JBeF9LRjBxc2VqQi1rajdxc3MtQm96NEJnY2ZmOGwzanh6NGtIel94b1ozSlB2NkptSUozWGstUExkU2RMNlU",
-      "headline": "The Candidates Who Won",
-      "outlet": "Civil Discourse with Joyce Vance",
-      "outlet_domain": "joycevance.substack.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-08T02:13:39.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12UHNMRWhBMHRvSGxyOEYwNzhweGtENzRsWEt5MzNUY1JBeF9LRjBxc2VqQi1rajdxc3MtQm96NEJnY2ZmOGwzanh6NGtIel94b1ozSlB2NkptSUozWGstUExkU2RMNlU?oc=5",
       "candidates": [
         "luria"
       ],
