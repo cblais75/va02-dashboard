@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:23:09.124Z",
+  "updated_at": "2026-12-08T23:39:04.344Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -19,6 +19,34 @@
     "kiggans.house.gov"
   ],
   "items": [
+    {
+      "id": "CBMipgFBVV95cUxOMnhYb2l4czR6QXdVdl9CSktzZjR0QUdialBMME1ib2RxZGZqaE05cTlyQzAyVElnUVV0QmY3aEhCTVNNSjJ1RWJEUTdBOTJtd1BUUzdyWVRjdjFqbGdVLU5QRXh3M3o2V204T00yRVZmaWFNcnhTRDlPeVAwUC1TanVtYjA2ZW1vUEhVOGRCOEdTdndBUURTaV91QkoybktFS2xLT19n",
+      "headline": "Elaine Luria – U.S. Congress – Industries",
+      "outlet": "OpenSecrets",
+      "outlet_domain": "opensecrets.org",
+      "local": false,
+      "official": false,
+      "date": "2026-12-07T15:45:07.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMnhYb2l4czR6QXdVdl9CSktzZjR0QUdialBMME1ib2RxZGZqaE05cTlyQzAyVElnUVV0QmY3aEhCTVNNSjJ1RWJEUTdBOTJtd1BUUzdyWVRjdjFqbGdVLU5QRXh3M3o2V204T00yRVZmaWFNcnhTRDlPeVAwUC1TanVtYjA2ZW1vUEhVOGRCOEdTdndBUURTaV91QkoybktFS2xLT19n?oc=5",
+      "candidates": [
+        "luria"
+      ],
+      "tags": []
+    },
+    {
+      "id": "CBMiwgFBVV95cUxQLXBzb0hEdnJ1d3FlM2NPdVQydEppXzd2NEJQb3pGamNfODVjX1RxNDFjcU96TXo0OVhxWEs2VEtDZGpsaEExajQtaHYxS1VCSkhTdUZudWJ2eFU1WEFLWmpTQ3pUcEhmUTEwZGVnQ3RjMm8tcUYyTDZ6ZU1fRC10YjlaT3dxN1NYNkRialEtbHk4R3VTWjdubUd2RkwzdnpKbWswR0hQdEZlaDh6dHZGb3hNZnF3cnlGWjZMcEo2R2M1QQ",
+      "headline": "Elaine Luria – U.S. Congress – Organizations",
+      "outlet": "OpenSecrets",
+      "outlet_domain": "opensecrets.org",
+      "local": false,
+      "official": false,
+      "date": "2026-12-07T05:17:24.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXBzb0hEdnJ1d3FlM2NPdVQydEppXzd2NEJQb3pGamNfODVjX1RxNDFjcU96TXo0OVhxWEs2VEtDZGpsaEExajQtaHYxS1VCSkhTdUZudWJ2eFU1WEFLWmpTQ3pUcEhmUTEwZGVnQ3RjMm8tcUYyTDZ6ZU1fRC10YjlaT3dxN1NYNkRialEtbHk4R3VTWjdubUd2RkwzdnpKbWswR0hQdEZlaDh6dHZGb3hNZnF3cnlGWjZMcEo2R2M1QQ?oc=5",
+      "candidates": [
+        "luria"
+      ],
+      "tags": []
+    },
     {
       "id": "CBMikwFBVV95cUxQUFdJVkkyZGRjemplRG1STXFiZmhLbmJUN1BWSE80OENTMzlPT2U3WnZiV1lQbG5ZTmZ3a2VyQS03NENXUnVYUGJkYWlWV3BmcDExWGR1Q3haMlZUMGtWX0xwX1FVXzc1Y0NHOUNqb2FJaDQwa2o1MGMyanMxU3pKY0RmeFRLQk5qRlQyWUozMlp1amc",
       "headline": "Jen Kiggans – U.S. Congress – PACs",
@@ -400,20 +428,6 @@
       "official": false,
       "date": "2026-11-09T01:57:13.000Z",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOWJ1Rmoyb2dnWFhTdVdOZUlmNFUyenlTNUM5WFU0T0d6RVhLUVVRZ05sQ2hHSzJIWGlnXzhNSVZ4X2RsNjJBSmRrQWRQMzNXSjhYa04xbUZiZEhXdlh3UXdWaUY2NllrZFJuaTlJSXhPdldoWVdKelFEWTV3R0lqREFhcG1mcTVGdVVySGItVzhNbVo5cU5WU2RvTS1Pa0tUYkFTTkJaNXA2dw?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMirAFBVV95cUxNOGNfblRRT0xtMkpQajcycldCVkVCUXExaXVvR0ZYNzBMMU1Wc0cyM2NSaWhOc0F0OVJURVdiWTRUUk1ldXJ1SnJRblNPOWxwYnA0UFdQRUxBbFVnVUJVUVhSU3RYNXo3a3NsTnk0TEVFM1lNb3Y2a3dlMGZxWVNNbUpJaWJ4d0I1dmZXdm1rQnlTMTRhVUxIR2lVNkQ0RGhwLTc0WFdFREdDc05i",
-      "headline": "Luria, Taylor will seek to balance oversight of Trump with governance",
-      "outlet": "The Virginian-Pilot",
-      "outlet_domain": "pilotonline.com",
-      "local": true,
-      "official": false,
-      "date": "2026-11-08T16:11:09.000Z",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOGNfblRRT0xtMkpQajcycldCVkVCUXExaXVvR0ZYNzBMMU1Wc0cyM2NSaWhOc0F0OVJURVdiWTRUUk1ldXJ1SnJRblNPOWxwYnA0UFdQRUxBbFVnVUJVUVhSU3RYNXo3a3NsTnk0TEVFM1lNb3Y2a3dlMGZxWVNNbUpJaWJ4d0I1dmZXdm1rQnlTMTRhVUxIR2lVNkQ0RGhwLTc0WFdFREdDc05i?oc=5",
       "candidates": [
         "luria"
       ],
