@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:49:13.017Z",
+  "updated_at": "2026-12-10T00:57:20.884Z",
   "cycle": 2026,
   "source": "Federal Election Commission, OpenFEC API (api.open.fec.gov)",
   "source_url": "https://www.fec.gov/data/elections/house/VA/02/2026/",
@@ -4180,7 +4180,7 @@
         "oppose": 2657710.74
       },
       "luria": {
-        "support": 222741.38,
+        "support": 222908.88,
         "oppose": 2219954.79
       }
     },
@@ -4375,6 +4375,14 @@
         "candidate": "luria",
         "support_oppose": "support",
         "total": 180.11,
+        "count": 1
+      },
+      {
+        "committee_id": "C00003590",
+        "committee_name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+        "candidate": "luria",
+        "support_oppose": "support",
+        "total": 167.5,
         "count": 1
       },
       {
