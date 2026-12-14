@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:44:30.482Z",
+  "updated_at": "2026-12-14T03:53:10.080Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -319,21 +319,6 @@
       "tags": [
         "poll"
       ]
-    },
-    {
-      "id": "CBMiygFBVV95cUxOM0Z2UnduV005WTEybEFUME5SMUJSMDZndjdNSnVVN2hGNXEyRkZKYzNoOWFuY21RbWZLSFh0Nnl0V295UHNJcndPUVQxdG11Y0NYdHN3eGVNOFhFdnYwYnhEM2pLRHZTU0FFOGduUTh6ajU4dF81QnA4TnVsNVNwWWdZUmpqMnFTQk5GVjlCSU1UQmg5ZmZycnRmN1NUUlZFelZ0Qmg1ZE9jY1EwOW5ONWM2b2dGV3N2UXhteUJCQzhLVEpoajZuVEJn",
-      "headline": "Pro-Israel Jewish Dem wins back her former Virginia congressional seat",
-      "outlet": "Heritage Florida Jewish News",
-      "outlet_domain": "heritagefl.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-13T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM0Z2UnduV005WTEybEFUME5SMUJSMDZndjdNSnVVN2hGNXEyRkZKYzNoOWFuY21RbWZLSFh0Nnl0V295UHNJcndPUVQxdG11Y0NYdHN3eGVNOFhFdnYwYnhEM2pLRHZTU0FFOGduUTh6ajU4dF81QnA4TnVsNVNwWWdZUmpqMnFTQk5GVjlCSU1UQmg5ZmZycnRmN1NUUlZFelZ0Qmg1ZE9jY1EwOW5ONWM2b2dGV3N2UXhteUJCQzhLVEpoajZuVEJn?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": []
     }
   ]
 }
