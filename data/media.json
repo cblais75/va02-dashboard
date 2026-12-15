@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:53:10.080Z",
+  "updated_at": "2026-12-15T10:11:07.460Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -19,6 +19,21 @@
     "kiggans.house.gov"
   ],
   "items": [
+    {
+      "id": "CBMilwFBVV95cUxNVU9MQnRRc1YtM0RmYkVJSVRfaHJnZ3U1b3FoLWU4eTZqdEUxeWdCZlRUWnpWNXRnY3FQSjJhaG54Q0llRjM4dWtxYS0yMlVLM2Z3aGlHdXRmREMxUHFhUW1ITnphNy1NZlVMcTZHbkUyU3NRV1Zydnd1VlpvdXU1cTNWeV8yOVpfZGJBUzh4Mjh0OTEydU5j",
+      "headline": "Luria donations exceeded Kiggans’, but not in IW",
+      "outlet": "Smithfield Times",
+      "outlet_domain": "smithfieldtimes.com",
+      "local": false,
+      "official": false,
+      "date": "2026-12-14T22:35:48.000Z",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVU9MQnRRc1YtM0RmYkVJSVRfaHJnZ3U1b3FoLWU4eTZqdEUxeWdCZlRUWnpWNXRnY3FQSjJhaG54Q0llRjM4dWtxYS0yMlVLM2Z3aGlHdXRmREMxUHFhUW1ITnphNy1NZlVMcTZHbkUyU3NRV1Zydnd1VlpvdXU1cTNWeV8yOVpfZGJBUzh4Mjh0OTEydU5j?oc=5",
+      "candidates": [
+        "kiggans",
+        "luria"
+      ],
+      "tags": []
+    },
     {
       "id": "CBMipgFBVV95cUxOMnhYb2l4czR6QXdVdl9CSktzZjR0QUdialBMME1ib2RxZGZqaE05cTlyQzAyVElnUVV0QmY3aEhCTVNNSjJ1RWJEUTdBOTJtd1BUUzdyWVRjdjFqbGdVLU5QRXh3M3o2V204T00yRVZmaWFNcnhTRDlPeVAwUC1TanVtYjA2ZW1vUEhVOGRCOEdTdndBUURTaV91QkoybktFS2xLT19n",
       "headline": "Elaine Luria – U.S. Congress – Industries",
