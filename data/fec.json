@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T00:57:20.884Z",
+  "updated_at": "2026-12-16T04:46:52.192Z",
   "cycle": 2026,
   "source": "Federal Election Commission, OpenFEC API (api.open.fec.gov)",
   "source_url": "https://www.fec.gov/data/elections/house/VA/02/2026/",
@@ -4177,11 +4177,11 @@
     "by_candidate": {
       "kiggans": {
         "support": 862283.8,
-        "oppose": 2657710.74
+        "oppose": 3557710.74
       },
       "luria": {
         "support": 222908.88,
-        "oppose": 2219954.79
+        "oppose": 2252521.59
       }
     },
     "groups": [
@@ -4208,6 +4208,14 @@
         "support_oppose": "oppose",
         "total": 921966.56,
         "count": 3
+      },
+      {
+        "committee_id": "C00710848",
+        "committee_name": "DMFI PAC",
+        "candidate": "kiggans",
+        "support_oppose": "oppose",
+        "total": 900000,
+        "count": 1
       },
       {
         "committee_id": "C00173153",
@@ -4304,6 +4312,14 @@
         "support_oppose": "support",
         "total": 40400,
         "count": 4
+      },
+      {
+        "committee_id": "C00892471",
+        "committee_name": "MAGA INC.",
+        "candidate": "luria",
+        "support_oppose": "oppose",
+        "total": 32566.8,
+        "count": 1
       },
       {
         "committee_id": "C00800995",
