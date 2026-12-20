@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:16:37.148Z",
+  "updated_at": "2026-12-20T17:25:56.697Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -331,37 +331,6 @@
         "kiggans"
       ],
       "tags": []
-    },
-    {
-      "id": "CBMiVkFVX3lxTFBPakp2bmlnczhTQWRMdENyNmpLMkdySGZLMm1mdXRUaVVfeWJaNENNbjZxa3FpOWtGbEVQVXVlVm95dlA1UDhWU2lNY0xvYV90RzhVU1dn",
-      "headline": "OPINION/ When patriotism drives Americans to oppose Trump’s war",
-      "outlet": "朝日新聞",
-      "outlet_domain": "asahi.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-19T09:23:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPakp2bmlnczhTQWRMdENyNmpLMkdySGZLMm1mdXRUaVVfeWJaNENNbjZxa3FpOWtGbEVQVXVlVm95dlA1UDhWU2lNY0xvYV90RzhVU1dn?oc=5",
-      "candidates": [
-        "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMigwFBVV95cUxPV0RzSmlxM2FXU1NWMzdkTGk0c19PM2ZLVG1lNHdJX3BUSVhQUHBZQnFvbUhfN1hrUWs1a2ItSUFtUGdwZVRzd3VsMm5qUGs5cG9CSHE5c0x3Uy1DbWRPN3hsRnp4bTlPU3R3bWVyZUI3bWs1bk9BbEoxSkNneWUwdGJkSQ",
-      "headline": "Virginia 2nd Congressional District 2026: Latest Polls",
-      "outlet": "The New York Times",
-      "outlet_domain": "nytimes.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-19T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0RzSmlxM2FXU1NWMzdkTGk0c19PM2ZLVG1lNHdJX3BUSVhQUHBZQnFvbUhfN1hrUWs1a2ItSUFtUGdwZVRzd3VsMm5qUGs5cG9CSHE5c0x3Uy1DbWRPN3hsRnp4bTlPU3R3bWVyZUI3bWs1bk9BbEoxSkNneWUwdGJkSQ?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
-      ],
-      "tags": [
-        "poll"
-      ]
     }
   ]
 }
