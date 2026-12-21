@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:25:56.697Z",
+  "updated_at": "2026-12-21T21:11:15.675Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -19,6 +19,23 @@
     "kiggans.house.gov"
   ],
   "items": [
+    {
+      "id": "CBMigwFBVV95cUxPV0RzSmlxM2FXU1NWMzdkTGk0c19PM2ZLVG1lNHdJX3BUSVhQUHBZQnFvbUhfN1hrUWs1a2ItSUFtUGdwZVRzd3VsMm5qUGs5cG9CSHE5c0x3Uy1DbWRPN3hsRnp4bTlPU3R3bWVyZUI3bWs1bk9BbEoxSkNneWUwdGJkSQ",
+      "headline": "Virginia 2nd Congressional District 2026: Latest Polls",
+      "outlet": "The New York Times",
+      "outlet_domain": "nytimes.com",
+      "local": false,
+      "official": false,
+      "date": "2026-12-15T21:35:41.000Z",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0RzSmlxM2FXU1NWMzdkTGk0c19PM2ZLVG1lNHdJX3BUSVhQUHBZQnFvbUhfN1hrUWs1a2ItSUFtUGdwZVRzd3VsMm5qUGs5cG9CSHE5c0x3Uy1DbWRPN3hsRnp4bTlPU3R3bWVyZUI3bWs1bk9BbEoxSkNneWUwdGJkSQ?oc=5",
+      "candidates": [
+        "kiggans",
+        "luria"
+      ],
+      "tags": [
+        "poll"
+      ]
+    },
     {
       "id": "CBMiggFBVV95cUxNVTVFQ2JxTS1qOTBtNFNCYm8zQmtyYXhfWWEzeTdzbE82TEVCamN5Ul9QajM1WXVNSHFtTnhCNTZvakNlMWhvRFdXV0pLdEx0OE9henR2cEtVWlh4T01LRTZRWXZJTVZrRTl1NWRCWmhQQUlfQW1YVDhZVFBYWVEyV2RB",
       "headline": "Virginia Democrats plan major events to draw candidates",
@@ -317,20 +334,6 @@
       "tags": [
         "poll"
       ]
-    },
-    {
-      "id": "CBMiXEFVX3lxTE9mVElHclJWcFRNYjlFblpoQlNuUklHUlREUVY5UEpZXzFETTFNOGZadzZZbmI1T3FRQmpxdkdtY1FDRmUtWEw1MEF3aEdRM3ZSRV8yUTg0c1ZMTlE4",
-      "headline": "Jen Kiggans",
-      "outlet": "The Wisconsin Independent",
-      "outlet_domain": "wisconsinindependent.com",
-      "local": false,
-      "official": false,
-      "date": "2026-11-21T21:05:27.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mVElHclJWcFRNYjlFblpoQlNuUklHUlREUVY5UEpZXzFETTFNOGZadzZZbmI1T3FRQmpxdkdtY1FDRmUtWEw1MEF3aEdRM3ZSRV8yUTg0c1ZMTlE4?oc=5",
-      "candidates": [
-        "kiggans"
-      ],
-      "tags": []
     }
   ]
 }
