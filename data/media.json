@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:45:54.559Z",
+  "updated_at": "2026-12-29T20:13:54.396Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -161,20 +161,6 @@
       "candidates": [
         "kiggans",
         "luria"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMilwFBVV95cUxNRHdXWnpqOE4yRmNLLWFtUUNnTUVLWU8zdHZwd0Z1TFFJckNXd3BoUEFkaTNNamZ2YVVwMkxDbHNzSU9VQTNMSC1vdERQYk8zZ252Zk44QjBlbzNnMzQ5dHlxQ2Y3dF8yRU1ERUtMQmRxT1Q2dFpJa0JkVExFdWY4Rnh0RkNCd2VPYUJnaGVjNFdZTmd2NlZn",
-      "headline": "Jen Kiggans – U.S. Congress – Summary",
-      "outlet": "OpenSecrets",
-      "outlet_domain": "opensecrets.org",
-      "local": false,
-      "official": false,
-      "date": "2026-11-29T06:46:34.000Z",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHdXWnpqOE4yRmNLLWFtUUNnTUVLWU8zdHZwd0Z1TFFJckNXd3BoUEFkaTNNamZ2YVVwMkxDbHNzSU9VQTNMSC1vdERQYk8zZ252Zk44QjBlbzNnMzQ5dHlxQ2Y3dF8yRU1ERUtMQmRxT1Q2dFpJa0JkVExFdWY4Rnh0RkNCd2VPYUJnaGVjNFdZTmd2NlZn?oc=5",
-      "candidates": [
-        "kiggans"
       ],
       "tags": []
     }
