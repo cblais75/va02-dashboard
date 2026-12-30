@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:13:54.396Z",
+  "updated_at": "2026-12-30T22:23:23.525Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -19,6 +19,20 @@
     "kiggans.house.gov"
   ],
   "items": [
+    {
+      "id": "CBMi2wFBVV95cUxOc2V6eGJ4RktRYXdlU0ZiV3JweFFxc1I4dTJUX1U3ZjZ2aUhmc0oxdGI3V01EbElxQ3RuOHgxbFJYVEZzMGFLSGc1c2pRYms0cm9jMzBEQ1lac1hySGwyLS1XU1FMbUZQV21vZXJIZ2NDMFd6b21oOVBMd3NtOTgzQVdKM1JSYVlPRFBBdVJKSkVlVWFad1lSNnBaczNVamxkMWJoLTdXaWFBNkJZQmw0RjZDVVRjOFhjUDZJMmFSOGlmVktWdFZRREFGcG9WaXpaN1poUDVYZWFBNWs",
+      "headline": "Two Kiggans Bills Honoring America’s History and Heroes Signed into Law as 119th Congress Comes to a Close",
+      "outlet": "House.gov",
+      "outlet_domain": "kiggans.house.gov",
+      "local": false,
+      "official": true,
+      "date": "2026-12-29T20:14:57.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2V6eGJ4RktRYXdlU0ZiV3JweFFxc1I4dTJUX1U3ZjZ2aUhmc0oxdGI3V01EbElxQ3RuOHgxbFJYVEZzMGFLSGc1c2pRYms0cm9jMzBEQ1lac1hySGwyLS1XU1FMbUZQV21vZXJIZ2NDMFd6b21oOVBMd3NtOTgzQVdKM1JSYVlPRFBBdVJKSkVlVWFad1lSNnBaczNVamxkMWJoLTdXaWFBNkJZQmw0RjZDVVRjOFhjUDZJMmFSOGlmVktWdFZRREFGcG9WaXpaN1poUDVYZWFBNWs?oc=5",
+      "candidates": [
+        "kiggans"
+      ],
+      "tags": []
+    },
     {
       "id": "CBMigwFBVV95cUxPV0RzSmlxM2FXU1NWMzdkTGk0c19PM2ZLVG1lNHdJX3BUSVhQUHBZQnFvbUhfN1hrUWs1a2ItSUFtUGdwZVRzd3VsMm5qUGs5cG9CSHE5c0x3Uy1DbWRPN3hsRnp4bTlPU3R3bWVyZUI3bWs1bk9BbEoxSkNneWUwdGJkSQ",
       "headline": "Virginia 2nd Congressional District 2026: Latest Polls",
