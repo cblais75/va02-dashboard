@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:23:23.525Z",
+  "updated_at": "2026-12-31T20:01:04.023Z",
   "source": "Google News RSS search",
   "queries": [
     "\"Jen Kiggans\"",
@@ -160,21 +160,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVm93TjBJX1RPdjZxTk4yTWNKUEphM0Q3QWhaU1FocFQ1am1Cbk1GQ052YVR3X0RMWW9FX25NemZOSFY5WS1lREZiRm5rS3BsbHdrSEFZNnY4dTI3VXdWMUtBcHFqRjNuZFZJb1k4X0VfZWR6MjFBeTE3Q3UwLVNMcWQ2S1JoUHhSMTJKa29jS0NkN3pIT3RnNjg1TVJ2YzJ3S3NLZUFYQUcxRlU1QUl5SVFFVHNXdHByMW5MYWVvMA?oc=5",
       "candidates": [
         "kiggans"
-      ],
-      "tags": []
-    },
-    {
-      "id": "CBMijwFBVV95cUxQT3pUNGcyLTBlbVN2MzZlWXhVY3ZnTFlFN29zYmVSMTk1ODlmTTV2QUJ2YTNsWGNLVE12QnZianJObHozNVNkQVd0ZVNWR0tsdk1IN1dIQnlDcGtGT1k3Y09zQXJidHp3RFFETjNPT0RxNzhTLTBBNGF4cGdTdElvU1d4MnFJM21BWGlWb3JWdw",
-      "headline": "Elaine Luria (D), Virginia’s 2nd District",
-      "outlet": "Substack",
-      "outlet_domain": "almanacofamericanpolitics.substack.com",
-      "local": false,
-      "official": false,
-      "date": "2026-12-01T15:02:01.000Z",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT3pUNGcyLTBlbVN2MzZlWXhVY3ZnTFlFN29zYmVSMTk1ODlmTTV2QUJ2YTNsWGNLVE12QnZianJObHozNVNkQVd0ZVNWR0tsdk1IN1dIQnlDcGtGT1k3Y09zQXJidHp3RFFETjNPT0RxNzhTLTBBNGF4cGdTdElvU1d4MnFJM21BWGlWb3JWdw?oc=5",
-      "candidates": [
-        "kiggans",
-        "luria"
       ],
       "tags": []
     }
