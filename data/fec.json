@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:46:52.192Z",
+  "updated_at": "2027-01-02T16:56:59.373Z",
   "cycle": 2026,
   "source": "Federal Election Commission, OpenFEC API (api.open.fec.gov)",
   "source_url": "https://www.fec.gov/data/elections/house/VA/02/2026/",
@@ -36,7 +36,7 @@
       "candidate_id": "H6VA02198",
       "name": "LURIA, ELAINE",
       "party": "DEM",
-      "incumbent_challenge": "Challenger",
+      "incumbent_challenge": null,
       "committee": {
         "id": "C00926303",
         "name": "ELAINE LURIA FOR CONGRESS"
